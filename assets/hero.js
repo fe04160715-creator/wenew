@@ -62,7 +62,7 @@ function mount(host,opt={}){
    const sw=((a+Math.PI/2)%(Math.PI*2)+Math.PI*2)%(Math.PI*2);
    P.forEach(([x,y,pa])=>{const d=((sw-pa)%(Math.PI*2)+Math.PI*2)%(Math.PI*2),seen=lt*3.2>=pa;const al=seen?Math.max(.35,1-d/1.6):.12;ctx.fillStyle=`rgba(255,255,255,${al})`;ctx.beginPath();ctx.arc(x,y,2.4+(seen?Math.max(0,1-d/1.6)*2.5:0),0,6.28);ctx.fill()})}
   if(s===1){[.12,.24,.36].forEach((k,i)=>{const pr=out(cl((lt-i*.22)/.8));const r=M*k*pr;ctx.globalAlpha=fade;ctx.strokeStyle=`rgba(125,155,255,${.8-i*.2})`;ctx.setLineDash([5,6]);ctx.lineWidth=1.3;ctx.beginPath();ctx.arc(px,py,r,0,6.28);ctx.stroke();ctx.setLineDash([]);
-    if(pr>.95){ctx.fillStyle='rgba(200,212,255,.9)';ctx.font='700 12px Archivo, sans-serif';ctx.fillText(['1km','3km','5km'][i],px+r*.72+6,py-r*.72)}});
+    if(pr>.95){ctx.fillStyle='rgba(200,212,255,.9)';ctx.font='700 12px Paperlogy, sans-serif';ctx.fillText(['1km','3km','5km'][i],px+r*.72+6,py-r*.72)}});
    ctx.globalAlpha=1;P.forEach(([x,y])=>{ctx.fillStyle='rgba(255,255,255,.4)';ctx.beginPath();ctx.arc(x,y,2.6,0,6.28);ctx.fill()})}
   if(s===2){P.forEach(([x,y],i)=>{const pr=cl((lt-i*.05)/.75);const e=ease(pr);const cx=x+(px-x)*e,cy=y+(py-y)*e;
     ctx.globalAlpha=pr>0?fade:0;ctx.strokeStyle='rgba(125,155,255,.55)';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(x,y);ctx.quadraticCurveTo((x+px)/2,(y+py)/2-40,cx,cy);ctx.stroke();ctx.globalAlpha=1;
@@ -97,15 +97,15 @@ function mount(host,opt={}){
   if(k>0&&k<1){const ea=-Math.PI/2+sweep;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(px+Math.cos(ea)*R0,py+Math.sin(ea)*R0,4,0,6.28);ctx.fill()}
   // 숫자 카운터
   const n=Math.round(k*100);ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#fff';
-  ctx.font=`800 ${Math.round(r*.6)}px Archivo, "Arial Black", sans-serif`;const nw=ctx.measureText(String(n)).width;
-  ctx.fillText(String(n),px-r*.1,py-r*.04);ctx.font=`800 ${Math.round(r*.28)}px Archivo, sans-serif`;ctx.fillStyle='#9fb5ff';ctx.fillText('%',px-r*.1+nw/2+r*.18,py+r*.06);
-  ctx.font=`700 ${Math.max(10,Math.round(r*.17))}px Pretendard, "Malgun Gothic", sans-serif`;ctx.fillStyle='rgba(200,212,255,.75)';ctx.fillText(done>0?'SOLD OUT':'SOLD',px,py+r*.46);
+  ctx.font=`800 ${Math.round(r*.6)}px Paperlogy, sans-serif`;const nw=ctx.measureText(String(n)).width;
+  ctx.fillText(String(n),px-r*.1,py-r*.04);ctx.font=`800 ${Math.round(r*.28)}px Paperlogy, sans-serif`;ctx.fillStyle='#9fb5ff';ctx.fillText('%',px-r*.1+nw/2+r*.18,py+r*.06);
+  ctx.font=`700 ${Math.max(10,Math.round(r*.17))}px Paperlogy, "Malgun Gothic", sans-serif`;ctx.fillStyle='rgba(200,212,255,.75)';ctx.fillText(done>0?'SOLD OUT':'SOLD',px,py+r*.46);
   // 완료: 확산 링 + 체크 배지 + 라벨
   if(done>0){for(let i=0;i<2;i++){const q=cl((lt-1.7-i*.35)/1.4);if(q>0&&q<1){ctx.strokeStyle=`rgba(125,155,255,${.55*(1-q)})`;ctx.lineWidth=2;ctx.beginPath();ctx.arc(px,py,R0+q*M*.22,0,6.28);ctx.stroke()}}
    const b=back(done),bx=px+R0*.72,by=py-R0*.72,br=Math.max(12,r*.24)*b;
    ctx.fillStyle='#2d5bff';ctx.beginPath();ctx.arc(bx,by,br,0,6.28);ctx.fill();ctx.strokeStyle='#0a0c10';ctx.lineWidth=3;ctx.stroke();
    ctx.strokeStyle='#fff';ctx.lineWidth=Math.max(2,br*.18);ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(bx-br*.38,by+br*.02);ctx.lineTo(bx-br*.08,by+br*.32);ctx.lineTo(bx+br*.42,by-br*.3);ctx.stroke();
-   const lab='100% 분양 완료',fs=Math.max(13,Math.round(r*.2));ctx.font=`700 ${fs}px Pretendard, "Malgun Gothic", sans-serif`;const lw=ctx.measureText(lab).width+fs*2.2,lh=fs*2.3,ly=py+R0+fs*1.6+(1-out(done))*10;
+   const lab='100% 분양 완료',fs=Math.max(13,Math.round(r*.2));ctx.font=`700 ${fs}px Paperlogy, "Malgun Gothic", sans-serif`;const lw=ctx.measureText(lab).width+fs*2.2,lh=fs*2.3,ly=py+R0+fs*1.6+(1-out(done))*10;
    ctx.globalAlpha=endF*done;rrect(ctx,px-lw/2,ly-lh/2,lw,lh,lh/2);ctx.fillStyle='rgba(45,91,255,.95)';ctx.fill();ctx.fillStyle='#fff';ctx.fillText(lab,px,ly+1);ctx.globalAlpha=endF}
   ctx.textAlign='left';ctx.textBaseline='alphabetic';ctx.globalAlpha=1;
  }
@@ -120,7 +120,7 @@ function mount(host,opt={}){
   const curve=t=>y+h-(h*.92)/(1+Math.exp(-9*(t-.55)))-h*.04;
   const T2=P.map((_,i)=>{const t=Math.random();const px=x+t*w,py=curve(t);return i%5<3?[px,py+(Math.random()-.5)*4]:[px,py+Math.random()*(y+h-py)]});
   const oc=document.createElement('canvas');oc.width=Math.ceil(w);oc.height=Math.ceil(h);const o=oc.getContext('2d');
-  let fs=h*.82;o.font=`800 ${fs}px Archivo, "Arial Black", sans-serif`;let tw=o.measureText('100%').width;if(tw>w*.98){fs*=w*.98/tw;o.font=`800 ${fs}px Archivo, "Arial Black", sans-serif`;tw=o.measureText('100%').width}
+  let fs=h*.82;o.font=`800 ${fs}px Paperlogy, sans-serif`;let tw=o.measureText('100%').width;if(tw>w*.98){fs*=w*.98/tw;o.font=`800 ${fs}px Paperlogy, sans-serif`;tw=o.measureText('100%').width}
   o.fillStyle='#fff';o.textBaseline='middle';o.fillText('100%',(w-tw)/2,h/2);S.txt={font:o.font,x:x+(w-tw)/2,y:y+h/2};
   const data=o.getImageData(0,0,oc.width,oc.height).data,pts=[];const st=Math.max(3,Math.round(Math.sqrt(w*h/n/2.2)));
   for(let yy=0;yy<oc.height;yy+=st)for(let xx=0;xx<oc.width;xx+=st)if(data[(yy*oc.width+xx)*4+3]>128)pts.push([x+xx,y+yy]);
@@ -146,11 +146,11 @@ function mount(host,opt={}){
   ctx.strokeStyle='rgba(255,255,255,.04)';ctx.lineWidth=1;ctx.beginPath();const gs=W<760?48:80;for(let x=0;x<W;x+=gs){ctx.moveTo(x,0);ctx.lineTo(x,H)}for(let y=0;y<H;y+=gs){ctx.moveTo(0,y);ctx.lineTo(W,y)}ctx.stroke();
   const [s,lt]=stageAt(t),D=DUR[s],{x,y,w,h}=R,mob=W<760;
   const fin=Math.min(1,lt/.5),fout=lt>D-.45?(D-lt)/.45:1,al=Math.min(fin,fout);
-  const ns=mob?h*.95:h*.9;ctx.font=`800 ${ns}px Archivo, "Arial Black", sans-serif`;ctx.lineWidth=1.2;ctx.strokeStyle=`rgba(125,155,255,${.35*al})`;const num='0'+(s+1),nw=ctx.measureText(num).width;ctx.strokeText(num,x+w-nw,y+ns*.86-(1-ease(fin))*30);
+  const ns=mob?h*.95:h*.9;ctx.font=`800 ${ns}px Paperlogy, sans-serif`;ctx.lineWidth=1.2;ctx.strokeStyle=`rgba(125,155,255,${.35*al})`;const num='0'+(s+1),nw=ctx.measureText(num).width;ctx.strokeText(num,x+w-nw,y+ns*.86-(1-ease(fin))*30);
   const fs=mob?17:Math.max(20,Math.min(30,w*.05)),lx=mob?x:x+w*.06,ly=mob?y+h*.2:y+h*.3;
   S.kw[s].forEach((k,i)=>{const ki=cl((lt-.15-i*.18)/.4)*fout;if(ki<=0)return;const yy=ly+i*fs*2.1;
-   ctx.font=`700 ${fs*.5}px Archivo, sans-serif`;ctx.fillStyle=`rgba(125,155,255,${ki})`;ctx.fillText('0'+(i+1),lx,yy-fs*.1+(1-ki)*14);
-   ctx.font=`700 ${fs}px Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif`;ctx.fillStyle=`rgba(255,255,255,${ki*(i===3?1:.88)})`;ctx.fillText(k,lx+fs*1.4,yy+(1-ki)*14);
+   ctx.font=`700 ${fs*.5}px Paperlogy, sans-serif`;ctx.fillStyle=`rgba(125,155,255,${ki})`;ctx.fillText('0'+(i+1),lx,yy-fs*.1+(1-ki)*14);
+   ctx.font=`700 ${fs}px Paperlogy, "Malgun Gothic", sans-serif`;ctx.fillStyle=`rgba(255,255,255,${ki*(i===3?1:.88)})`;ctx.fillText(k,lx+fs*1.4,yy+(1-ki)*14);
    ctx.strokeStyle=`rgba(255,255,255,${.12*ki})`;ctx.beginPath();ctx.moveTo(lx,yy+fs*.75);ctx.lineTo(lx+(mob?w*.6:w*.5)*ki,yy+fs*.75);ctx.stroke()})}
 
  const fns={data:[initData,drawData],topo:[initTopo,drawTopo],type:[initType,drawType]}[type];

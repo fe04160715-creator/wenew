@@ -36,29 +36,29 @@ const markup=`
    <rect x="-270" y="-360" width="560" height="760" fill="#000" opacity=".7" filter="url(#wshadow)" transform="translate(26 34)"/>
    <rect x="-280" y="-380" width="560" height="760" fill="url(#wpaper)"/>
    <rect x="-262" y="-362" width="524" height="724" fill="none" stroke="#c7a866" stroke-width="1.2" opacity=".55"/>
-   <text x="0" y="-318" text-anchor="middle" font-family="Archivo,Pretendard,sans-serif" font-size="11" letter-spacing="6" fill="#a8823c">WENEW · PREMIUM RESIDENCE</text>
-   <text x="0" y="-272" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="700" font-size="36" fill="#1b1d22">아파트 공급계약서</text>
+   <text x="0" y="-318" text-anchor="middle" font-family="Paperlogy,sans-serif" font-size="11" letter-spacing="6" fill="#a8823c">WENEW · PREMIUM RESIDENCE</text>
+   <text x="0" y="-272" text-anchor="middle" font-family="Paperlogy,sans-serif" font-weight="700" font-size="36" fill="#1b1d22">아파트 공급계약서</text>
    <line x1="-210" x2="210" y1="-248" y2="-248" stroke="#1b1d22" stroke-width="1.4"/>
    <line x1="-210" x2="210" y1="-243" y2="-243" stroke="#1b1d22" stroke-width=".5"/>
    ${['단 지 명','동 · 호 수','공급면적','계 약 일'].map((l,i)=>`
    <g transform="translate(-210 ${-196+i*52})">
     <rect x="0" y="-26" width="420" height="44" fill="none" stroke="#d6cdbb" stroke-width="1"/>
     <rect x="0" y="-26" width="118" height="44" fill="#efe8da"/>
-    <text x="59" y="2" text-anchor="middle" font-family="'Noto Serif KR',serif" font-size="15" fill="#5b5547">${l}</text>
-    <g clip-path="url(#wc${i})"><g transform="translate(136 0)"><text x="0" y="3" font-family="'Noto Serif KR',serif" font-weight="600" font-size="17" fill="#1b1d22">${['위뉴 프리미어 레지던스','101동 2301호','전용 84.98㎡','2026년 12월 14일'][i]}</text></g></g>
+    <text x="59" y="2" text-anchor="middle" font-family="Paperlogy,sans-serif" font-size="15" fill="#5b5547">${l}</text>
+    <g clip-path="url(#wc${i})"><g transform="translate(136 0)"><text x="0" y="3" font-family="Paperlogy,sans-serif" font-weight="600" font-size="17" fill="#1b1d22">${['위뉴 프리미어 레지던스','101동 2301호','전용 84.98㎡','2026년 12월 14일'][i]}</text></g></g>
    </g>`).join('')}
    ${Array.from({length:7},(_,i)=>`<rect x="-210" y="${30+i*20}" width="${[420,396,410,360,418,300,388][i]}" height="5" rx="2.5" fill="#cfc6b4" opacity=".8"/>`).join('')}
-   <text x="-210" y="218" font-family="'Noto Serif KR',serif" font-size="13.5" fill="#5b5547">위 계약 내용을 확인하고 계약을 체결합니다.</text>
-   <text x="-210" y="296" font-family="'Noto Serif KR',serif" font-size="16" fill="#1b1d22">계 약 자</text>
+   <text x="-210" y="218" font-family="Paperlogy,sans-serif" font-size="13.5" fill="#5b5547">위 계약 내용을 확인하고 계약을 체결합니다.</text>
+   <text x="-210" y="296" font-family="Paperlogy,sans-serif" font-size="16" fill="#1b1d22">계 약 자</text>
    <line x1="-120" x2="150" y1="304" y2="304" stroke="#1b1d22" stroke-width="1"/>
    <circle cx="200" cy="292" r="30" fill="none" stroke="#b9a98a" stroke-width="1" stroke-dasharray="3 4"/>
-   <text x="200" y="298" text-anchor="middle" font-family="'Noto Serif KR',serif" font-size="15" fill="#b9a98a">(인)</text>
+   <text x="200" y="298" text-anchor="middle" font-family="Paperlogy,sans-serif" font-size="15" fill="#b9a98a">(인)</text>
    <path id="wsig" d="${SIG}" transform="translate(-100 258)" fill="none" stroke="#1d2a5c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
    <g id="wseal" transform="translate(200 292)" opacity="0">
     <g filter="url(#wink)">
      <circle r="31" fill="none" stroke="#c2261f" stroke-width="4.5"/>
      <circle r="24" fill="none" stroke="#c2261f" stroke-width="1.5"/>
-     <text y="9" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="25" fill="#c2261f">印</text>
+     <text y="9" text-anchor="middle" font-family="Paperlogy,sans-serif" font-weight="900" font-size="25" fill="#c2261f">印</text>
     </g>
    </g>
    <circle id="wripple" cx="200" cy="292" r="30" fill="none" stroke="#c2261f" stroke-width="2" opacity="0"/>
@@ -73,7 +73,7 @@ const markup=`
     <g transform="translate(-232 18) rotate(14)">
      <rect x="-46" y="-26" width="92" height="52" rx="6" fill="#151a24" stroke="url(#wgold)" stroke-width="1.5"/>
      <circle cx="-34" cy="0" r="4" fill="none" stroke="url(#wgold)" stroke-width="1.5"/>
-     <text x="6" y="7" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="700" font-size="18" fill="#e9d29a">2301</text>
+     <text x="6" y="7" text-anchor="middle" font-family="Paperlogy, sans-serif" font-weight="700" font-size="18" fill="#e9d29a">2301</text>
     </g>
    </g>
   </g>

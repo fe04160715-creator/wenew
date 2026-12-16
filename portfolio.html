@@ -6,9 +6,7 @@
 <title>수행실적 | 위뉴 WENEW</title>
 <meta name="claude:search" content="분양대행사 위뉴의 수행실적 페이지. 분양대행 실적, 입주촉진 실적과 사례 그래프, 임원진 경력 실적을 보여줍니다.">
 <meta name="description" content="전국 각지의 분양 현장에서 쌓아 온 위뉴의 경험입니다.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preload" href="assets/fonts/Paperlogy-7Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/Paperlogy-4Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <style>
 main{background:#fff;color:var(--ink)}
@@ -53,11 +51,11 @@ main{background:#fff;color:var(--ink)}
 @media(max-width:560px){.mv{grid-template-columns:1fr}}
 .csum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:50px;border-top:2px solid var(--ink)}
 .csum div{padding:24px 0 0}
-.csum b{display:block;font:800 clamp(36px,4.4vw,62px)/1 var(--en);font-stretch:112%;letter-spacing:-.03em}
+.csum b{display:block;font:800 clamp(36px,4.4vw,62px)/1 var(--en);letter-spacing:-.03em}
 .csum span{font-size:14.5px;color:var(--mute)}
 .ctable{margin-top:50px}
 .cy{display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;border-top:1px solid var(--lineD);padding:22px 0}
-.cy h3{margin:0;font:800 34px/1 var(--en);font-stretch:112%;color:#c3c7ce}
+.cy h3{margin:0;font:800 34px/1 var(--en);color:#c3c7ce}
 .cy.in h3{color:var(--ink);transition:color .6s}
 .cy ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px}
 .cy li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--lineD);font-size:15.5px}
@@ -88,7 +86,7 @@ main{background:#fff;color:var(--ink)}
 <main>
 <section class="panel sec white" id="p-sales">
   <div class="wrap">
-    <div class="stit"><div class="kicker">Sales Agency</div><h2 class="h3 rv">분양대행 실적</h2><p class="lead rv">2020년 설립 이후 위뉴가 직접 수행한 분양대행 현장입니다. 사진에 마우스를 올리면 상세 정보를 볼 수 있습니다.</p></div>
+    <div class="stit"><div class="kicker">Sales Agency</div><h2 class="h3 rv">분양대행 실적</h2><p class="lead rv">2020년 설립 이후 위뉴가 직접 수행한 분양대행 현장입니다.<br>사진을 누르거나 마우스를 올리면 상세 정보를 볼 수 있습니다.</p></div>
     <div class="filt" id="filt" role="group" aria-label="연도별 보기"></div>
     <div class="pg" id="pg"></div>
   </div>
@@ -96,7 +94,7 @@ main{background:#fff;color:var(--ink)}
 
 <section class="panel sec white" id="p-movein" hidden>
   <div class="wrap">
-    <div class="stit"><div class="kicker">Move-in Management</div><h2 class="h3 rv">4개 대단지 입주 판매 · 촉진 수행</h2><p class="lead rv">미분양 판매 · 악성세대 해결 · 재판매 · 입주 경쟁 대응까지, 유형별 경험을 모두 갖추고 있습니다.</p></div>
+    <div class="stit"><div class="kicker">Move-in Management</div><h2 class="h3 rv">4개 대단지 입주 판매 · 촉진 수행</h2><p class="lead rv">미분양 판매 · 악성세대 해결 · 재판매 · 입주 경쟁 대응까지,<br>유형별 경험을 모두 갖추고 있습니다.</p></div>
     <div class="mv" id="mv"></div>
   </div>
 </section>

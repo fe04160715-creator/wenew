@@ -9,7 +9,7 @@ const ease=x=>x<.5?4*x*x*x:1-((-2*x+2)**3)/2;
 const out=x=>1-(1-x)**3;
 const back=x=>{const c=1.7;return 1+(c+1)*(x-1)**3+c*(x-1)**2};
 const BLUE=[45,91,255],LB=[125,155,255],WH=[255,255,255];
-const FONT='Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif',EN='Archivo, "Arial Black", sans-serif';
+const FONT='Paperlogy, "Malgun Gothic", sans-serif',EN='Paperlogy, sans-serif';
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function rnd(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 
