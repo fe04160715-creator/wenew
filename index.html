@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>위뉴 WENEW | 분양대행 전문기업</title>
+<meta name="claude:search" content="분양대행 전문기업 주식회사 위뉴(WENEW)의 기업 홈페이지 메인. 스크롤하면 데이터 입자가 시장 분석의 수요 군집, 판매 전략 매트릭스, 고객이 계약으로 이어지는 퍼널, 세대 배치표가 채워지며 100% 분양 완료에 이르는 네 단계 장면으로 바뀝니다. 이어서 선택 이유, 전국 수행현장 지도, 수행실적, 경영진이 나옵니다. 검은 바탕과 코발트 블루의 세련된 분양대행사 사이트입니다.">
+<meta name="description" content="대형건설사 마케팅 임원 출신 전문가 그룹 ㈜위뉴 — 시장조사부터 분양 완료까지 시행사의 편에서 함께하는 분양대행 파트너">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.story{position:relative;height:620vh;background:radial-gradient(110% 90% at 72% 40%,#111a30 0%,#0a0c10 58%,#07080b 100%)}
+.stick{position:sticky;top:0;height:100svh;overflow:hidden}
+.cvs{position:absolute;inset:0}.cvs canvas{display:block}
+.txt{position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none}
+.txt .wrap{position:relative;height:100%}
+.sc{position:absolute;left:clamp(18px,4vw,48px);top:50%;width:min(40%,540px);transform:translateY(calc(-50% + 26px));opacity:0;transition:opacity .55s,transform .7s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.sc.on{opacity:1;transform:translateY(-50%);pointer-events:auto}
+.sc .ek{font:700 13px var(--en);font-stretch:112%;letter-spacing:.3em;color:var(--blue2)}
+.sc h1{margin:22px 0 0;font-size:clamp(42px,5.2vw,82px);line-height:1.12;letter-spacing:-.045em;font-weight:800}
+.sc h1 span{color:#8a93a3}
+.sc .hp{margin:26px 0 0;color:#b3b9c2;font-size:clamp(16px,1.3vw,18px);max-width:440px}
+.sc .act{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.sc .act .btn{color:#fff}
+.sc .no{display:flex;align-items:baseline;gap:16px}
+.sc .no b{font:800 clamp(64px,7vw,112px)/.8 var(--en);font-stretch:112%;color:transparent;-webkit-text-stroke:1.4px rgba(125,155,255,.9);letter-spacing:-.04em}
+.sc .no span{font:700 13px var(--en);letter-spacing:.2em;color:var(--blue2)}
+.sc h2{margin:26px 0 0;font-size:clamp(30px,3.3vw,50px);line-height:1.22;letter-spacing:-.04em;font-weight:800}
+.sc .d{margin:20px 0 0;color:#b3b9c2;font-size:clamp(16px,1.25vw,18px);max-width:460px}
+.sc ul{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.sc li{border:1px solid rgba(255,255,255,.2);color:#9aa1ab;padding:8px 14px;font-size:14px;font-weight:600;border-radius:30px;transition:.35s}
+.sc li.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.snav{position:absolute;left:0;right:0;bottom:0;z-index:3}
+.snav .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-bottom:28px}
+.snav button{background:none;border:0;color:#fff;text-align:left;padding:0;cursor:pointer;font:inherit;opacity:.4;transition:opacity .4s;min-height:44px}
+.snav button.on,.snav button.done{opacity:1}
+.snav .bar{display:block;height:2px;background:rgba(255,255,255,.16);margin-bottom:12px;position:relative;overflow:hidden}
+.snav .bar i{position:absolute;inset:0;background:var(--blue2);transform:scaleX(0);transform-origin:left}
+.snav b{font:800 12px var(--en);letter-spacing:.1em;color:var(--blue2)}
+.snav span{display:block;font-weight:700;font-size:15px;margin-top:2px}
+.cue{position:absolute;left:50%;bottom:110px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font:700 11px var(--en);letter-spacing:.24em;color:#8a93a3;transition:opacity .4s}
+.cue i{width:1px;height:44px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
+.cue i::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{to{top:100%}}
+@media(max-width:899px){.story{height:560vh}.sc{left:18px;right:18px;width:auto;top:auto;bottom:96px;transform:translateY(20px)}.sc.on{transform:none}
+ .sc h1{font-size:clamp(34px,9vw,46px)}.sc .hp{font-size:15px;margin-top:14px}.sc .act{margin-top:20px}
+ .sc .no b{font-size:52px}.sc h2{font-size:clamp(24px,6.4vw,30px);margin-top:12px}.sc .d{font-size:14.5px;margin-top:10px}.sc ul{margin-top:14px;gap:6px}.sc li{font-size:12.5px;padding:6px 11px}
+ .snav .wrap{gap:8px;padding-bottom:18px}.snav span{font-size:12px}.snav b{font-size:10px}.cue{display:none}
+ .sc[data-s="0"]{bottom:110px}}
+@media(max-height:700px) and (min-width:900px){.sc h2{font-size:34px}.sc .no b{font-size:64px}}
+.why{padding:clamp(90px,11vw,150px) 0;background:var(--paper);color:var(--ink)}
+.why .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.why .top h2{margin:16px 0 0;font-size:clamp(30px,3.6vw,52px);line-height:1.2;letter-spacing:-.04em}
+.why .top p{margin:0;color:#4a505a;font-size:17px}
+.wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:64px;border-top:2px solid var(--ink)}
+.wg article{padding:30px 26px 10px 0;border-right:1px solid var(--lineD);margin-right:26px}
+.wg article:last-child{border-right:0;margin-right:0}
+.wg b{font:800 14px var(--en);color:var(--blue)}
+.wg h3{margin:16px 0 10px;font-size:21px;letter-spacing:-.02em}
+.wg p{margin:0;color:#5a606a;font-size:15.5px}
+@media(max-width:900px){.why .top{grid-template-columns:1fr}.wg{grid-template-columns:repeat(2,minmax(0,1fr))}.wg article{margin-right:0;padding-right:18px;border-right:0;border-bottom:1px solid var(--lineD);padding-bottom:24px}}
+@media(max-width:520px){.wg{grid-template-columns:1fr}}
+.kmap{padding:clamp(90px,12vw,160px) 0;border-top:1px solid var(--line);overflow:hidden}
+.kg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,5vw,80px);align-items:center}
+.kg .lead2{color:#b3b9c2;margin:26px 0 0;max-width:460px;font-size:17px}
+.lg{display:flex;gap:22px;flex-wrap:wrap;margin:34px 0 0;font-size:14.5px;color:#c4c9d1}
+.lg span{display:inline-flex;align-items:center;gap:8px}
+.lg i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.lg .a{background:#2d5bff;box-shadow:0 0 0 3px rgba(45,91,255,.3)}.lg .b{background:rgba(255,255,255,.85);width:9px;height:9px}
+.rg{margin-top:30px;border-top:1px solid var(--line)}
+.rg button{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:#fff;padding:16px 0;cursor:pointer;font:inherit;transition:background .25s,padding .25s}
+.rg button:hover,.rg button.on{background:rgba(45,91,255,.12);padding-left:12px}
+.rg b{font-size:16px}.rg span{color:#9aa1ab;font-size:14.5px;line-height:1.6}
+.mapw{position:relative;max-width:560px;width:100%;margin:0 auto}
+.mapw svg{width:100%;height:auto;display:block;overflow:visible}
+.mapw .dot{fill:rgba(255,255,255,.22)}
+.mapw .pn2{transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .55s cubic-bezier(.34,1.56,.64,1),opacity .3s;cursor:pointer;outline:0}
+.kmap.in .mapw .pn2{transform:scale(1)}
+.mapw .pn2.dim{opacity:.18}
+.mapw .pa circle.c{fill:#2d5bff;stroke:#fff;stroke-width:1.6}
+.mapw .pa circle.r{fill:none;stroke:#7d9bff;stroke-width:1.4;transform-box:fill-box;transform-origin:center;animation:ring 2.4s infinite}
+@keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(3.2);opacity:0}}
+.mapw .pb circle{fill:rgba(255,255,255,.85)}
+.mapw .pn2:hover circle.c,.mapw .pn2:focus circle.c{fill:#fff}.mapw .pb:hover circle,.mapw .pb:focus circle{fill:#7d9bff}
+.mapw .city{fill:#5c6370;font:600 12px var(--kr)}
+.tip{position:absolute;pointer-events:none;background:#fff;color:var(--ink);padding:10px 14px;font-size:13.5px;line-height:1.45;white-space:nowrap;transform:translate(-50%,calc(-100% - 14px));opacity:0;transition:opacity .2s;box-shadow:0 10px 30px rgba(0,0,0,.4);z-index:3}
+.tip.on{opacity:1}.tip b{display:block;font-size:14.5px}.tip small{color:#5a606a}.tip em{font-style:normal;color:var(--blue);font-weight:700;font-size:12px}
+@media(max-width:860px){.kg{grid-template-columns:1fr}.mapw{max-width:420px;order:-1}}
+.works{padding:clamp(90px,12vw,160px) 0}
+.works .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ctrl button,.ctrl a{min-height:46px;padding:0 18px;border:1px solid var(--lineD);background:transparent;color:var(--ink);font:600 15px var(--kr);cursor:pointer;transition:.2s;display:inline-flex;align-items:center}
+.ctrl .ar{width:46px;padding:0;justify-content:center;font-size:18px}
+.ctrl .ar:hover,.ctrl a:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.track{display:flex;gap:clamp(14px,2vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding:44px clamp(18px,4vw,48px) 10px;scroll-padding:0 clamp(18px,4vw,48px);scrollbar-width:none;max-width:1320px;margin:0 auto}
+@media(min-width:1320px){.track{max-width:none;padding-left:calc((100vw - 1320px)/2 + 48px);scroll-padding-left:calc((100vw - 1320px)/2 + 48px)}}
+.track::-webkit-scrollbar{display:none}
+.card{flex:0 0 clamp(270px,30vw,400px);scroll-snap-align:start}
+.card .ph{aspect-ratio:4/5;overflow:hidden;position:relative;background:#ddd}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1.06)}
+.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,12,16,.75))}
+.card .tag{position:absolute;left:16px;top:16px;z-index:2;font-size:12.5px;font-weight:700;padding:6px 11px;background:#fff;color:var(--ink)}
+.card .tag.ing{background:var(--blue);color:#fff}
+.card .yr{position:absolute;right:16px;bottom:14px;z-index:2;font:800 40px/1 var(--en);font-stretch:112%;color:#fff}
+.card h3{margin:18px 0 6px;font-size:20px;line-height:1.35}
+.card .m{color:#5a606a;font-size:14.5px;margin:0}
+.card .w{margin:10px 0 0;font-size:14.5px;font-weight:700;color:var(--blue)}
+.bar2{max-width:1320px;margin:26px auto 0;padding:0 clamp(18px,4vw,48px)}
+.bar2 div{height:2px;background:var(--lineD)}.bar2 i{display:block;height:100%;background:var(--ink);width:20%}
+.leader{padding:clamp(90px,12vw,160px) 0;background:var(--ink2)}
+.leader .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.leader .top p{color:var(--gray);margin:0}
+.ppl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:70px}
+.pp .ph{aspect-ratio:4/5;overflow:hidden;background:#d9dadc}
+.pp img{width:100%;height:100%;object-fit:cover;object-position:top;filter:grayscale(1) contrast(1.05);transition:transform .9s}
+.pp:hover img{transform:scale(1.04)}
+.pp h3{margin:22px 0 2px;font-size:26px}.pp h3 small{font-size:15px;color:var(--gray);margin-left:8px;font-weight:600}
+.pp .co{color:var(--blue2);font-weight:700;font-size:14.5px;margin:6px 0 0}
+@media(max-width:860px){.leader .top{grid-template-columns:1fr}.ppl{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.pp h3{font-size:18px}.pp h3 small{display:block;margin:0}.pp .co{font-size:12.5px}}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--ink)}
+.qk{position:relative;min-height:340px;overflow:hidden;display:flex;align-items:flex-end;padding:clamp(24px,3vw,40px)}
+.qk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.6) brightness(.4);transition:transform 1s,filter .6s}
+.qk:hover img{transform:scale(1.06);filter:grayscale(0) brightness(.5)}
+.qk div{position:relative}
+.qk b{display:block;font:800 clamp(28px,3vw,40px)/1 var(--en);font-stretch:112%}
+.qk span{display:block;margin-top:10px;color:#c4c9d1}
+.qk i{font-style:normal;display:inline-block;margin-top:18px;border-bottom:1px solid #fff;font-weight:700}
+@media(max-width:860px){.quick{grid-template-columns:1fr}.qk{min-height:220px}}
+
+.why .wg b{font:800 12.5px var(--en);letter-spacing:.06em;color:var(--blue)}
+.svc{padding:clamp(90px,11vw,150px) 0;background:#fff;color:var(--ink)}
+.svc .top,.ptn .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.svc h2,.ptn h2,.cband h2{margin:16px 0 0;font-size:clamp(30px,3.6vw,52px);line-height:1.2;letter-spacing:-.04em}
+.svc .more{font-weight:700;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.svc .more:hover{color:var(--blue);border-color:var(--blue)}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:60px}
+.sg article{border:1px solid var(--lineD);padding:clamp(26px,3vw,40px);transition:background .35s,color .35s,transform .35s;background:#fff}
+.sg article:hover{background:var(--ink);color:#fff;transform:translateY(-6px)}
+.sg span{font:800 13px var(--en);letter-spacing:.1em;color:var(--blue);text-transform:uppercase}
+.sg article:hover span{color:var(--blue2)}
+.sg h3{margin:14px 0 10px;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em}
+.sg p{margin:0 0 24px;color:#5a606a}.sg article:hover p{color:#b3b9c2}
+.sg ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--lineD)}
+.sg article:hover ul{border-color:rgba(255,255,255,.14)}
+.sg li{padding:11px 0 11px 18px;position:relative;border-bottom:1px solid var(--lineD);font-size:15.5px;font-weight:600}
+.sg article:hover li{border-color:rgba(255,255,255,.14)}
+.sg li::before{content:"";position:absolute;left:0;top:50%;width:8px;height:2px;background:var(--blue)}
+@media(max-width:900px){.sg{grid-template-columns:1fr}}
+.ptn{padding:clamp(80px,10vw,130px) 0;background:#fff;color:var(--ink);border-top:1px solid var(--lineD)}
+.ptn .top p{margin:0;color:#5a606a;max-width:420px}
+.pl{list-style:none;margin:50px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--lineD);border-left:1px solid var(--lineD)}
+.pl li{border-right:1px solid var(--lineD);border-bottom:1px solid var(--lineD);padding:30px 20px;text-align:center;transition:background .3s}
+.pl li:hover{background:var(--paper)}
+.pl b{display:block;font-size:clamp(17px,1.6vw,21px);letter-spacing:-.02em}
+.pl span{display:block;margin-top:4px;font:700 13px var(--en);color:#8a8f98;letter-spacing:.02em}
+.pl li:last-child b{color:#8a8f98}
+@media(max-width:760px){.pl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cband{background:var(--blue);color:#fff;padding:clamp(80px,10vw,130px) 0;position:relative;overflow:hidden}
+.cband::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%);mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.cband .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:end}
+.cband .kicker{color:#fff}.cband p{color:#dbe3ff;margin:18px 0 0;font-size:17px}
+.ci2 .tel{display:grid;gap:6px;font:800 clamp(34px,4.4vw,60px)/1 var(--en);font-stretch:112%;letter-spacing:-.03em;border-bottom:2px solid rgba(255,255,255,.4);padding-bottom:14px}
+.ci2 small{font:700 12.5px var(--en);letter-spacing:.2em;color:#dbe3ff}
+.ci2 p{display:grid;gap:6px;font-size:16px;color:#fff;margin:22px 0 0}
+.ci2 .bt{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.ci2 .btn{color:#fff;border-color:rgba(255,255,255,.6)}
+.ci2 .btn:hover{background:#fff;color:var(--blue);border-color:#fff}
+.ci2 .fill2{background:#fff;color:var(--blue);border-color:#fff}
+@media(max-width:860px){.cband .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="p-main" data-title="위뉴 WENEW | 분양대행 전문기업">
+<header id="hd">
+  <div class="bar">
+    <a href="index.html" aria-label="위뉴 홈"><img class="logo lw" src="images/logo-white.png" alt="WENEW"><img class="logo li" src="images/logo-ink.png" alt=""></a>
+    <ul class="gnb" aria-label="주요 메뉴"><li><a href="company.html">회사소개</a><div class="sub"><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></li><li><a href="business.html">사업영역</a><div class="sub"><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></li><li><a href="portfolio.html">수행실적</a><div class="sub"><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></li><li><a href="contact.html">업무의뢰</a><div class="sub"><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></li></ul>
+    <div class="hr"><a class="cta-s" href="contact.html">업무의뢰</a><button class="burger" id="burger" aria-label="전체 메뉴" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+  <div class="mega-bg"></div>
+</header>
+<div id="menu" aria-hidden="true"><div class="pic"></div><nav aria-label="전체 메뉴"><div class="g"><a href="company.html">Company<small>회사소개</small></a><div><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></div><div class="g"><a href="business.html">Business<small>사업영역</small></a><div><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></div><div class="g"><a href="portfolio.html">Portfolio<small>수행실적</small></a><div><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></div><div class="g"><a href="contact.html">Contact<small>업무의뢰</small></a><div><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></div><p class="tel">TEL 031-8027-3892 · 경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p></nav></div>
+
+
+<section class="story" id="top" aria-label="위뉴의 분양 4단계">
+ <div class="stick">
+  <div class="cvs" id="cvs" role="img" aria-label="데이터 입자가 시장 분석, 전략 설계, 고객 퍼널, 세대 배치표 100% 분양 완료로 차례로 바뀌는 그래픽"></div>
+  <div class="txt"><div class="wrap">
+   <article class="sc on" data-s="0">
+    <div class="ek">WE CREATE NEW VALUE</div>
+    <h1>분양의 처음부터<br><span>마지막 한 세대까지.</span></h1>
+    <p class="hp">데이터로 시장을 읽고, 현장에서 계약을 만듭니다. 위뉴가 분양을 완성하는 네 단계입니다.</p>
+    <div class="act"><a class="btn fill" href="contact.html">분양대행 의뢰하기 <span aria-hidden="true">→</span></a><a class="btn" href="company.html">회사소개</a></div>
+   </article>
+   <article class="sc" data-s="1"><div class="no"><b>01</b><span>MARKET RESEARCH</span></div>
+    <h2>데이터로 시장을 읽고,<br>수요를 찾아냅니다.</h2><p class="d">지역·경쟁·수요·구매력을 분석해 분양 가능성을 판단합니다.</p>
+    <ul><li data-q=".08">지역 분석</li><li data-q=".2">경쟁 분석</li><li data-q=".32">수요 분석</li><li data-q=".44">구매력 분석</li></ul></article>
+   <article class="sc" data-s="2"><div class="no"><b>02</b><span>STRATEGY</span></div>
+    <h2>사업지에 맞는 전략으로<br>판매 방향을 설계합니다.</h2><p class="d">상품별 타깃과 가격, 조직, 마케팅 전략을 구체화합니다.</p>
+    <ul><li data-q=".08">타깃</li><li data-q=".28">가격</li><li data-q=".48">조직</li><li data-q=".68">마케팅</li></ul></article>
+   <article class="sc" data-s="3"><div class="no"><b>03</b><span>SALES</span></div>
+    <h2>고객을 움직이고,<br>계약을 만들어냅니다.</h2><p class="d">사전영업부터 청약, 계약까지 현장에서 실행합니다.</p>
+    <ul><li data-q="0">사전영업</li><li data-q=".24">견본주택</li><li data-q=".48">청약</li><li data-q=".72">계약</li></ul></article>
+   <article class="sc" data-s="4"><div class="no"><b>04</b><span>COMPLETE</span></div>
+    <h2>마지막 한 세대까지,<br>책임지고 분양을 완성합니다.</h2><p class="d">계약 관리부터 잔여 세대 판매, 사후 고객 관리까지 분양의 전 과정을 책임집니다.</p>
+    <ul><li data-q=".02">계약 관리</li><li data-q=".55">잔여 세대 판매</li><li data-q=".92">사후 고객 관리</li></ul></article>
+  </div></div>
+  <div class="cue" id="cue"><i></i>SCROLL</div>
+  <nav class="snav" aria-label="단계 이동"><div class="wrap">
+   <button type="button" data-g="1"><span class="bar"><i></i></span><b>01</b><span>시장 분석</span></button>
+   <button type="button" data-g="2"><span class="bar"><i></i></span><b>02</b><span>전략 설계</span></button>
+   <button type="button" data-g="3"><span class="bar"><i></i></span><b>03</b><span>영업 · 계약</span></button>
+   <button type="button" data-g="4"><span class="bar"><i></i></span><b>04</b><span>분양 완성</span></button>
+  </div></nav>
+ </div>
+</section>
+<script src="assets/story.js"></script>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="top"><div><div class="kicker">Why WENEW</div><h2 class="rv">위뉴와<br>함께하는 이유</h2></div><p class="rv">분양의 성패는 현장에서 결정됩니다.<br>위뉴는 경험 많은 임원진이 직접 현장을 이끕니다.</p></div>
+    <div class="wg">
+      <article class="rv"><b>01 · One-Stop Process</b><h3>분양 전 과정 원스톱</h3><p>시장조사부터 계약 관리까지 한 팀이 이어가 책임의 공백이 없습니다.</p></article>
+      <article class="rv"><b>02 · Executive Leadership</b><h3>임원급 현장 총괄</h3><p>임원이 직접 현장을 맡아 판단과 실행이 빠릅니다.</p></article>
+      <article class="rv"><b>03 · In-house System</b><h3>자체 통합관리 시스템</h3><p>당첨자 관리와 부적격 검수를 체계적으로 관리합니다.</p></article>
+      <article class="rv"><b>04 · Client-first Partnership</b><h3>사업주체 관점</h3><p>대행사가 아닌 사업주체의 시각으로 사업성을 함께 고민합니다.</p></article>
+    </div>
+  </div>
+</section>
+
+
+<section class="svc" id="business">
+  <div class="wrap">
+    <div class="top"><div><div class="kicker">Business area</div><h2 class="rv">시장조사에서 시작해<br>분양 완료로 끝냅니다</h2></div><a class="more rv" href="business.html">사업영역 자세히 보기 →</a></div>
+    <div class="sg">
+      <article class="rv"><span>Research</span><h3>시장조사 · 분양성 검토</h3><p>입지와 수요를 데이터로 검증해 분양 가능성을 판단합니다.</p><ul><li>입지·교통·개발계획 분석</li><li>인구·세대·미분양 수급분석</li><li>시세·분양가·경쟁단지 분석</li><li>분양성 검토 보고</li></ul></article>
+      <article class="rv"><span>Strategy</span><h3>분양 마케팅 전략</h3><p>사업지에 맞는 타깃과 가격, 판매 방향을 설계합니다.</p><ul><li>시장·상품 분석</li><li>SWOT · STP 전략</li><li>셀링포인트·컨셉 도출</li><li>분양가·공급 전략</li></ul></article>
+      <article class="rv"><span>Selling</span><h3>분양대행</h3><p>조직 구성부터 청약·계약까지 현장에서 실행합니다.</p><ul><li>분양 조직 구성·상담 교육</li><li>견본주택 개관·운영</li><li>청약·당첨자 관리·부적격 검수</li><li>계약 관리·잔여 세대 판매</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<script src="assets/korea.js"></script>
+<section class="kmap" id="numbers">
+  <div class="wrap kg">
+    <div>
+      <div class="kicker">Nationwide track record</div>
+      <h2 class="h2 rv">Across<br><i>Korea</i></h2>
+      <p class="lead2 rv">수도권부터 충청, 영남, 호남까지. 전국 각지의 분양 현장에서 쌓아 온 경험이 위뉴의 경쟁력입니다.</p>
+      <div class="lg rv"><span><i class="a"></i>위뉴 수행 현장</span><span><i class="b"></i>임원진 수행 현장</span></div>
+      <div class="rg rv" id="rg" aria-label="권역별 수행 지역"></div>
+    </div>
+    <div class="mapw" id="mapw"><svg id="ksvg" role="img" aria-label="대한민국 지도 위 위뉴와 임원진의 분양 수행 현장 위치"></svg><div class="tip" id="tip" role="status"></div></div>
+  </div>
+</section>
+
+<section class="works light" id="works">
+  <div class="wrap top">
+    <div><div class="kicker">Track record</div><h2 class="h2 rv">Our<br><i>Works</i></h2></div>
+    <div class="ctrl"><button type="button" class="ar" id="prev" aria-label="이전 실적">←</button><button type="button" class="ar" id="next" aria-label="다음 실적">→</button><a href="portfolio.html">전체 실적 보기 →</a></div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="수행 단지 목록"></div>
+  <div class="bar2"><div><i id="tbar"></i></div></div>
+</section>
+
+
+
+
+<section class="leader" id="leader">
+  <div class="wrap">
+    <div class="top"><div><div class="kicker">Leadership</div><h2 class="h2 rv">New<br><i>Veteran</i></h2></div><p class="rv">㈜대우건설 마케팅을 이끌던 임원진이 위뉴의 현장을 직접 책임집니다. <a href="company.html#leaders" style="border-bottom:1px solid;color:#fff">경영진 소개 →</a></p></div>
+    <div class="ppl" id="ppl"></div>
+  </div>
+</section>
+
+<section class="cband" id="contact">
+  <div class="wrap">
+    <div><div class="kicker">Contact</div><h2 class="rv">다음 분양 프로젝트,<br>위뉴와 함께 시작하세요</h2><p class="rv">사업지 검토부터 분양 완료까지, 임원이 직접 상담합니다.</p></div>
+    <div class="ci2 rv">
+      <a class="tel" href="tel:031-8027-3892"><small>TEL</small>031-8027-3892</a>
+      <p><small>OFFICE</small>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p>
+      <div class="bt"><a class="btn fill2" href="contact.html">분양대행 의뢰하기 →</a><a class="btn" href="company.html#location">오시는 길</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">WENEW</p>
+    <div class="row">
+      <div><div class="fl"><a href="company.html">회사소개</a><a href="business.html">사업영역</a><a href="portfolio.html">수행실적</a><a href="contact.html">업무의뢰</a></div>
+      <p>상호 주식회사 위뉴 · 대표이사 윤점식 · 사업자등록번호 436-88-01996</p><p>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호 · TEL 031-8027-3892</p><p>© 2026 WENEW. All rights reserved.</p></div>
+      <a class="top-btn" href="#">TOP ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+const {$,$$,RM,num,esc}=W,{works,career,people}=WD;
+/* story */
+const scs=$$('.sc'),nb=$$('.snav button'),cue=$('#cue');let cur=-1;
+const ST=WenewStory.mount({section:$('#top'),host:$('#cvs'),
+ onScene:s=>{cur=s;scs.forEach(a=>a.classList.toggle('on',+a.dataset.s===s));nb.forEach((b,i)=>{b.classList.toggle('on',i+1===s);b.classList.toggle('done',i+1<s)});cue.style.opacity=s===0?1:0},
+ onProgress:(s,q)=>{nb.forEach((b,i)=>{const bar=b.querySelector('i');bar.style.transform=`scaleX(${i+1<s?1:i+1===s?q:0})`});
+  const a=scs[s];if(a)$$('li',a).forEach(li=>li.classList.toggle('on',q>=+li.dataset.q))}});
+nb.forEach(b=>b.addEventListener('click',()=>ST&&ST.goto(+b.dataset.g)));
+
+/* nationwide map */
+{const K=window.KMAP,svg=$('#ksvg'),tip=$('#tip'),mw=$('#mapw');
+ const merc=la=>Math.log(Math.tan(Math.PI/4+la*Math.PI/360)),P=([la,lo])=>[(lo-K.L0)*Math.PI/180*K.k,(merc(K.LA1)-merc(la))*K.k];
+ const reg=([la,lo])=>la>=36.9&&lo<127.9?'수도권':lo>=127.9||la<35.6&&lo>=127.9?'영남권':la<35.75?'호남권':'충청권';
+ const city=s=>s==='경기 광주'?'경기 광주':s.replace(/^(서울|인천|부산|대구|울산|광주)\s.*$/,'$1').replace(/^(경기|경북|경남|충남|전남)\s/,'').replace(/\s.*$/,'');
+ const sites=[...works.map(w=>({n:w.n,ll:w.ll,a:1,sub:`${w.loc} · ${w.y}`,c:city(w.loc.split(' ').slice(0,2).join(' '))})),
+  ...career.filter(c=>c[4]).map(([n,r,u,y,ll])=>({n,ll,a:0,sub:`${r} · ${num(u)}세대 · ${y}`,c:city(r)}))];
+ sites.forEach(x=>{x.p=P(x.ll);x.r=reg(x.ll)});
+ const cities=[['서울',37.62,126.96],['대전',36.35,127.38],['대구',35.87,128.55],['부산',35.2,129.02],['광주',35.16,126.85]];
+ let g=`<path d="${K.path}" fill="rgba(255,255,255,.025)" stroke="rgba(255,255,255,.16)" stroke-width=".8"/>`;
+ g+=K.dots.map(([x,y])=>`<circle class="dot" cx="${x}" cy="${y}" r="1.7"/>`).join('');
+ g+=cities.map(([n,la,lo])=>{const[x,y]=P([la,lo]);return`<text class="city" x="${x-34}" y="${y+4}">${n}</text>`}).join('');
+ const order=[...sites].sort((a,b)=>a.a-b.a);
+ g+=order.map((x,i)=>`<g class="pn2 ${x.a?'pa':'pb'}" tabindex="0" data-i="${sites.indexOf(x)}" style="transition-delay:${(.15+i*.035).toFixed(2)}s">${x.a?`<circle class="r" cx="${x.p[0]}" cy="${x.p[1]}" r="6"/><circle class="c" cx="${x.p[0]}" cy="${x.p[1]}" r="6.5"/>`:`<circle cx="${x.p[0]}" cy="${x.p[1]}" r="4.2"/>`}</g>`).join('');
+ svg.setAttribute('viewBox',`0 0 ${K.w} ${K.h}`);svg.innerHTML=g;
+ const show=el=>{const x=sites[+el.dataset.i],b=svg.getBoundingClientRect(),m=mw.getBoundingClientRect(),s2=b.width/K.w;
+  tip.innerHTML=`<em>${x.a?'위뉴 수행':'임원진 수행'}</em><b>${esc(x.n)}</b><small>${esc(x.sub)}</small>`;tip.style.left=(b.left-m.left+x.p[0]*s2)+'px';tip.style.top=(b.top-m.top+x.p[1]*s2)+'px';tip.classList.add('on')};
+ $$('.pn2',svg).forEach(el=>{el.addEventListener('mouseenter',()=>show(el));el.addEventListener('focus',()=>show(el));el.addEventListener('click',()=>show(el));el.addEventListener('mouseleave',()=>tip.classList.remove('on'));el.addEventListener('blur',()=>tip.classList.remove('on'))});
+ const regs=['수도권','충청권','영남권','호남권'];
+ $('#rg').innerHTML=regs.map(r=>{const cs=[...new Set(sites.filter(x=>x.r===r).map(x=>x.c))];return`<button type="button" data-r="${r}"><b>${r}</b><span>${cs.join(' · ')}</span></button>`}).join('');
+ const hl=r=>$$('.pn2',svg).forEach(el=>el.classList.toggle('dim',!!r&&sites[+el.dataset.i].r!==r));
+ $$('#rg button').forEach(b=>{b.addEventListener('mouseenter',()=>hl(b.dataset.r));b.addEventListener('focus',()=>hl(b.dataset.r));b.addEventListener('mouseleave',()=>hl(null));b.addEventListener('blur',()=>hl(null));b.addEventListener('click',()=>{const on=!b.classList.contains('on');$$('#rg button').forEach(x=>x.classList.remove('on'));b.classList.toggle('on',on);hl(on?b.dataset.r:null)})});
+ $('#numbers').classList.add('rv');
+}
+
+/* works slider */
+const track=$('#track'),tbar=$('#tbar');
+track.innerHTML=works.filter(w=>w.cat.includes('sale')).map(w=>`<article class="card"><div class="ph"><img src="images/${w.img}" alt="${esc(w.n)} 조감도" loading="lazy"><span class="tag">분양대행</span><span class="yr">${w.y}</span></div><h3>${esc(w.n)}</h3><p class="m">${esc(w.loc)} · ${w.u?'총 '+num(w.u)+'세대':esc(w.t)}</p></article>`).join('');
+const tb=()=>{const m=track.scrollWidth-track.clientWidth,r=Math.max(track.clientWidth/track.scrollWidth*100,12);tbar.style.width=r+'%';tbar.style.marginLeft=(m>0?track.scrollLeft/m*(100-r):0)+'%'};
+const step=d=>{const c=track.querySelector('.card');track.scrollBy({left:d*(c?c.offsetWidth+20:300),behavior:RM?'auto':'smooth'})};
+$('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('click',()=>step(1));
+track.addEventListener('scroll',tb,{passive:true});addEventListener('resize',tb);tb();
+track.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* leaders */
+$('#ppl').innerHTML=people.map(p=>`<a class="pp rv" href="company.html#leaders"><div class="ph"><img src="images/${p.img}" alt="${p.n} ${p.r}" loading="lazy"></div><h3>${p.n}<small>${p.r}</small></h3><p class="co">${p.co}</p></a>`).join('');
+W.reveal();
+
+W.reveal();
+}
+</script>
+</body>
+</html>

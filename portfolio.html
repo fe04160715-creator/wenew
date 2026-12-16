@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수행실적 | 위뉴 WENEW</title>
+<meta name="claude:search" content="분양대행사 위뉴의 수행실적 페이지. 분양대행 실적, 입주촉진 실적과 사례 그래프, 임원진 경력 실적을 보여줍니다.">
+<meta name="description" content="전국 각지의 분양 현장에서 쌓아 온 위뉴의 경험입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+main{background:#fff;color:var(--ink)}
+.filt{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:44px 0 40px}
+.filt button{min-height:46px;padding:0 22px;border:1px solid var(--lineD);background:#fff;color:var(--ink);font:600 15px var(--kr);cursor:pointer;transition:.2s}
+.filt button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filt button:hover{border-color:var(--ink)}
+.pg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+.pc{position:relative;overflow:hidden;background:#000;aspect-ratio:4/3.4;color:#fff}
+.pc img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1),filter .6s;filter:brightness(.9)}
+.pc:hover img,.pc:focus-within img{transform:scale(1.07);filter:brightness(.35)}
+.pc .lb{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(0deg,rgba(10,12,16,.85),transparent);transition:opacity .4s}
+.pc .lb b{font-size:18px}.pc .lb span{display:block;font-size:13.5px;color:#c4c9d1}
+.pc .tg{position:absolute;left:16px;top:16px;font-size:12.5px;font-weight:700;padding:5px 10px;background:#fff;color:var(--ink)}
+.pc .tg.ing{background:var(--blue);color:#fff}
+.pc .ov{position:absolute;inset:0;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;justify-content:flex-end;opacity:0;transform:translateY(20px);transition:.45s}
+.pc:hover .ov,.pc:focus-within .ov{opacity:1;transform:none}
+.pc:hover .lb,.pc:focus-within .lb{opacity:0}
+.pc .ov h3{margin:0 0 12px;font-size:21px;line-height:1.3}
+.pc .ov dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px}
+.pc .ov dt{color:#9aa1ab}.pc .ov dd{margin:0}
+.pc .ov p{margin:12px 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.25);font-weight:700;color:var(--blue2);font-size:14.5px}
+@media(max-width:960px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pg{grid-template-columns:1fr}}
+@media(hover:none){.pc .ov{opacity:1;transform:none;background:linear-gradient(0deg,rgba(10,12,16,.9) 40%,transparent)}.pc .lb{display:none}}
+.mv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:60px}
+.mv article{border:1px solid var(--lineD);display:flex;flex-direction:column}
+.mv .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.mv .ph img{width:100%;height:100%;object-fit:cover}
+.mv .st{position:absolute;left:12px;top:12px;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:20px;background:var(--ink);color:#fff}
+.mv .st.ing{background:var(--blue)}
+.mv .in{padding:20px}
+.mv .ar{font:700 13px var(--en);color:var(--blue)}
+.mv h3{margin:4px 0 12px;font-size:18px;min-height:2.7em;line-height:1.35}
+.mv dl{margin:0;display:grid;grid-template-columns:62px 1fr;gap:6px 10px;font-size:14px;border-top:1px solid var(--lineD);padding-top:12px}
+.mv dt{color:var(--mute)}.mv dd{margin:0}
+.mv .w{margin-top:auto;background:var(--ink);color:#fff;padding:16px 20px;font-size:13.5px;font-weight:600;line-height:1.5;min-height:94px;display:flex;flex-direction:column;justify-content:flex-start}
+
+.mv .w small{display:block;color:#9aa1ab;font-weight:600;font-size:12px}
+
+@media(max-width:1000px){.mv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.mv{grid-template-columns:1fr}}
+.csum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:50px;border-top:2px solid var(--ink)}
+.csum div{padding:24px 0 0}
+.csum b{display:block;font:800 clamp(36px,4.4vw,62px)/1 var(--en);font-stretch:112%;letter-spacing:-.03em}
+.csum span{font-size:14.5px;color:var(--mute)}
+.ctable{margin-top:50px}
+.cy{display:grid;grid-template-columns:140px minmax(0,1fr);gap:20px;border-top:1px solid var(--lineD);padding:22px 0}
+.cy h3{margin:0;font:800 34px/1 var(--en);font-stretch:112%;color:#c3c7ce}
+.cy.in h3{color:var(--ink);transition:color .6s}
+.cy ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px}
+.cy li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--lineD);font-size:15.5px}
+.cy li span{color:var(--mute);white-space:nowrap;font-size:14.5px}
+@media(max-width:760px){.cy{grid-template-columns:1fr;gap:10px}.cy ul{grid-template-columns:1fr}.csum{grid-template-columns:1fr}}
+
+/* v8 수행실적: 대표 이미지 강조 갤러리 */
+.pg .pc:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.pg .pc:first-child .lb b{font-size:26px}.pg .pc:first-child .ov h3{font-size:28px}
+.pc img{height:100%}
+@media(max-width:960px){.pg .pc:first-child{grid-row:span 1;aspect-ratio:16/10}}
+@media(max-width:560px){.pg .pc:first-child{grid-column:span 1;aspect-ratio:4/3.4}}
+</style>
+</head>
+<body class="p-pf" data-title="위뉴 WENEW">
+<header id="hd">
+  <div class="bar">
+    <a href="index.html" aria-label="위뉴 홈"><img class="logo lw" src="images/logo-white.png" alt="WENEW"><img class="logo li" src="images/logo-ink.png" alt=""></a>
+    <ul class="gnb" aria-label="주요 메뉴"><li><a href="company.html">회사소개</a><div class="sub"><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></li><li><a href="business.html">사업영역</a><div class="sub"><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></li><li class="cur"><a href="portfolio.html">수행실적</a><div class="sub"><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></li><li><a href="contact.html">업무의뢰</a><div class="sub"><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></li></ul>
+    <div class="hr"><a class="cta-s" href="contact.html">업무의뢰</a><button class="burger" id="burger" aria-label="전체 메뉴" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+  <div class="mega-bg"></div>
+</header>
+<div id="menu" aria-hidden="true"><div class="pic"></div><nav aria-label="전체 메뉴"><div class="g"><a href="company.html">Company<small>회사소개</small></a><div><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></div><div class="g"><a href="business.html">Business<small>사업영역</small></a><div><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></div><div class="g"><a href="portfolio.html">Portfolio<small>수행실적</small></a><div><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></div><div class="g"><a href="contact.html">Contact<small>업무의뢰</small></a><div><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></div><p class="tel">TEL 031-8027-3892 · 경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p></nav></div>
+<section class="svis v-pf"><div class="mosaic" aria-hidden="true"><div class="mrow"><img src="images/pj-seosuwon.jpg" alt=""><img src="images/pj-yangju.jpg" alt=""><img src="images/pj-pyeongtaek.jpg" alt=""><img src="images/pj-yonggye.jpg" alt=""><img src="images/pj-suji.jpg" alt=""><img src="images/pj-gumi-elifore2.jpg" alt=""><img src="images/pj-pocheon.jpg" alt=""><img src="images/pj-gumi-songjeong.jpg" alt=""><img src="images/pj-gildong.jpg" alt=""><img src="images/pj-pohang.jpg" alt=""><img src="images/pj-seosuwon.jpg" alt=""><img src="images/pj-yangju.jpg" alt=""><img src="images/pj-pyeongtaek.jpg" alt=""><img src="images/pj-yonggye.jpg" alt=""></div><div class="mrow"><img src="images/pj-yonggye.jpg" alt=""><img src="images/pj-suji.jpg" alt=""><img src="images/pj-gumi-elifore2.jpg" alt=""><img src="images/pj-pocheon.jpg" alt=""><img src="images/pj-gumi-songjeong.jpg" alt=""><img src="images/pj-gildong.jpg" alt=""><img src="images/pj-pohang.jpg" alt=""><img src="images/pj-seosuwon.jpg" alt=""><img src="images/pj-yangju.jpg" alt=""><img src="images/pj-pyeongtaek.jpg" alt=""><img src="images/pj-yonggye.jpg" alt=""><img src="images/pj-suji.jpg" alt=""><img src="images/pj-gumi-elifore2.jpg" alt=""><img src="images/pj-pocheon.jpg" alt=""></div><div class="mrow"><img src="images/pj-pocheon.jpg" alt=""><img src="images/pj-gumi-songjeong.jpg" alt=""><img src="images/pj-gildong.jpg" alt=""><img src="images/pj-pohang.jpg" alt=""><img src="images/pj-seosuwon.jpg" alt=""><img src="images/pj-yangju.jpg" alt=""><img src="images/pj-pyeongtaek.jpg" alt=""><img src="images/pj-yonggye.jpg" alt=""><img src="images/pj-suji.jpg" alt=""><img src="images/pj-gumi-elifore2.jpg" alt=""><img src="images/pj-pocheon.jpg" alt=""><img src="images/pj-gumi-songjeong.jpg" alt=""><img src="images/pj-gildong.jpg" alt=""><img src="images/pj-pohang.jpg" alt=""></div></div><div class="wrap"><div class="bc"><a href="index.html">HOME</a><i>/</i><a href="portfolio.html">수행실적</a><i>/</i><b id="bcCur">분양대행 실적</b></div><h1>Portfolio</h1><p>전국 각지의 분양 현장에서 쌓아 온 위뉴의 경험입니다.</p></div></section>
+<nav class="tabs" aria-label="수행실적 하위 메뉴"><div class="in"><a class="home" href="index.html" aria-label="홈으로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a class="t" href="#sales">분양대행 실적</a><a class="t" href="#movein">입주촉진 실적</a><a class="t" href="#career">임원진 경력</a></div></nav>
+
+<main>
+<section class="panel sec white" id="p-sales">
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Sales Agency</div><h2 class="h3 rv">분양대행 실적</h2><p class="lead rv">2020년 설립 이후 위뉴가 직접 수행한 분양대행 현장입니다. 사진에 마우스를 올리면 상세 정보를 볼 수 있습니다.</p></div>
+    <div class="filt" id="filt" role="group" aria-label="연도별 보기"></div>
+    <div class="pg" id="pg"></div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-movein" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Move-in Management</div><h2 class="h3 rv">4개 대단지 입주 판매 · 촉진 수행</h2><p class="lead rv">미분양 판매 · 악성세대 해결 · 재판매 · 입주 경쟁 대응까지, 유형별 경험을 모두 갖추고 있습니다.</p></div>
+    <div class="mv" id="mv"></div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-career" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Leadership Track Record</div><h2 class="h3 rv">임원진 수행 경력</h2><p class="lead rv">위뉴 설립 이전, 경영진이 직접 기획·분양을 담당한 주요 단지입니다.</p></div>
+    <div class="csum" id="csum"></div>
+    <div class="ctable" id="ctable"></div>
+  </div>
+</section>
+</main>
+<section class="cta-band"><div class="wrap"><h2>다음 성공 사례의 주인공,<br>위뉴와 함께 만들어 가시겠습니까?</h2><a class="btn" href="contact.html">분양대행 의뢰하기 →</a></div></section>
+
+<nav class="pnav" aria-label="페이지 이동"><a class="pv" href="business.html"><small>← PREV</small><b>Business</b><span>사업영역</span></a><a class="nx" href="contact.html"><small>NEXT →</small><b>Contact</b><span>업무의뢰</span></a></nav><footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">WENEW</p>
+    <div class="row">
+      <div><div class="fl"><a href="company.html">회사소개</a><a href="business.html">사업영역</a><a href="portfolio.html">수행실적</a><a href="contact.html">업무의뢰</a></div>
+      <p>상호 주식회사 위뉴 · 대표이사 윤점식 · 사업자등록번호 436-88-01996</p><p>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호 · TEL 031-8027-3892</p><p>© 2026 WENEW. All rights reserved.</p></div>
+      <a class="top-btn" href="#">TOP ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+const {$,$$,num,esc}=W,{works,career}=WD;
+const sales=works.filter(w=>w.cat.includes('sale'));
+const years=[...new Set(sales.map(w=>w.y))].sort((a,b)=>b-a);let cy='all';
+const filt=$('#filt'),pg=$('#pg');
+function render(){
+ filt.innerHTML=[['all','전체'],...years.map(y=>[String(y),y+'년'])].map(([k,v])=>`<button type="button" id="y-${k}" data-k="${k}" aria-pressed="${k===cy}">${v}</button>`).join('');
+ pg.innerHTML=sales.filter(w=>cy==='all'||String(w.y)===cy).map(w=>`<article class="pc" tabindex="0"><img src="images/${w.img}" alt="${esc(w.n)} 조감도" loading="lazy"><span class="tg">${w.y}</span><div class="lb"><b>${esc(w.n)}</b><span>${esc(w.loc)}</span></div><div class="ov"><h3>${esc(w.n)}</h3><dl><dt>위치</dt><dd>${esc(w.loc)}</dd><dt>규모</dt><dd>${w.u?'총 '+num(w.u)+'세대':esc(w.t)}</dd>${w.b?`<dt>구성</dt><dd>${esc(w.b)}</dd>`:''}${w.c?`<dt>시공</dt><dd>${esc(w.c)}</dd>`:''}<dt>시기</dt><dd>${w.y}년</dd></dl></div></article>`).join('');
+ W.reveal();
+}
+filt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cy=b.dataset.k;render();$('#y-'+cy).focus()});
+render();
+$('#mv').innerHTML=[['평택','평택 푸르지오 센터파인','pj-pyeongtaek.jpg','평택 화양지구','지상 29층 8개동',851,"'24 / '26.11",'잔금 납부 유도, 매물 관리'],
+ ['구미','구미 푸르지오 엘리포레시티','pj-gumi-elifore2.jpg','거의지구 도시개발','지상 29층 17개동',1722,"'21.11 / '24.10",'입주촉진 이후 미분양·해약분 재판매'],
+ ['포항','포항 아이파크','pj-pohang.jpg','오천읍 용산리','지상 29층 8개동',1144,"'21.10 / '24.06",'입주촉진, 악성·미입주 세대 관리'],
+ ['대구','용계역 푸르지오 아츠베르','pj-yonggye.jpg','용계동 도시개발','지상 15층 21개동',1313,"'21.06 / '23.10",'준공 시점까지 미분양 판매·입주촉진']]
+ .map(([a,n,img,loc,sc,u,d,w,ing])=>`<article class="rv"><div class="ph"><img src="images/${img}" alt="${n} 조감도" loading="lazy"><span class="st">완료</span></div><div class="in"><div class="ar">${a}</div><h3>${n}</h3><dl><dt>위치</dt><dd>${loc}</dd><dt>규모</dt><dd>${sc}</dd><dt>세대수</dt><dd>${num(u)}세대</dd><dt>분양/입주</dt><dd>${d}</dd></dl></div><div class="w"><small>수행 내용</small>${w}</div></article>`).join('');
+/* career */
+const tot=career.reduce((s,c)=>s+c[2],0);
+$('#csum').innerHTML=`<div><b data-count="${career.length}">${career.length}</b><span>개 단지</span></div><div><b data-count="${tot}">${num(tot)}</b><span>총 공급 세대</span></div><div><b>2004–2020</b><span>수행 기간</span></div>`;
+const by={};career.forEach(c=>(by[c[3]]=by[c[3]]||[]).push(c));
+$('#ctable').innerHTML=Object.keys(by).sort((a,b)=>b-a).map(y=>`<div class="cy rv"><h3>${y}</h3><ul>${by[y].map(([n,r,u])=>`<li><b>${n}</b><span>${r?r+' · ':''}${num(u)}세대</span></li>`).join('')}</ul></div>`).join('');
+W.reveal();
+
+}
+</script>
+</body>
+</html>

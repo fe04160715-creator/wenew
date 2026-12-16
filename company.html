@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>회사소개 | 위뉴 WENEW</title>
+<meta name="claude:search" content="분양대행사 위뉴의 회사소개 페이지. CEO 인사말, 위뉴 스토리, 경영진, 연혁, 오시는 길을 탭으로 나눠 보여줍니다.">
+<meta name="description" content="대형건설사 마케팅 임원 출신이 직접 현장을 책임지는 분양 전문가 그룹입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+main{background:#fff;color:var(--ink)}
+.gr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,6vw,100px);align-items:start}
+.gr .ph{position:sticky;top:170px}
+.gr .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:grayscale(1);background:#e4e5e7}
+.gr .ph figcaption{margin-top:14px;font-size:14px;color:var(--mute)}
+.letter p{font-size:17px;line-height:1.95;color:#2d3138;margin:0 0 22px}
+.letter p:first-of-type{font-weight:700;color:var(--ink)}
+.sign{display:flex;align-items:baseline;gap:16px;margin-top:40px;padding-top:28px;border-top:1px solid var(--lineD)}
+.sign span{color:var(--mute);font-size:15px}
+.sign b{font:700 30px var(--serif);letter-spacing:.06em}
+@media(max-width:860px){.gr{grid-template-columns:1fr}.gr .ph{position:static;max-width:420px}}
+.vals{margin-top:80px;border-top:2px solid var(--ink)}
+.val{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);padding:clamp(40px,6vw,80px) 0;border-bottom:1px solid var(--lineD);align-items:start}
+.val h3{margin:0;font:800 clamp(40px,6vw,86px)/.92 var(--en);font-stretch:112%;letter-spacing:-.04em}
+.val h3 i{font-style:normal;color:#b5b9c0}
+.val .no{font:800 14px var(--en);color:var(--blue);margin-bottom:14px}
+.val h4{margin:0 0 14px;font-size:clamp(20px,2vw,26px);line-height:1.45}
+.val p{margin:0;color:var(--mute)}
+@media(max-width:860px){.val{grid-template-columns:1fr}}
+.why{background:var(--ink);color:#fff;margin-top:clamp(70px,9vw,120px);padding:clamp(40px,6vw,80px)}
+.why h3{margin:0 0 34px;font-size:clamp(26px,3vw,38px)}
+.why .grid4>div{border-top:1px solid var(--line);padding-top:20px}
+.why b{display:block;font-size:18px;color:#fff;margin-bottom:8px}
+.why p{margin:0;color:#b3b9c2;font-size:15px}
+.ld{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);padding:clamp(40px,6vw,70px) 0;border-top:1px solid var(--lineD);align-items:center}
+.ld:first-of-type{border-top:2px solid var(--ink);margin-top:60px}
+.ld img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:grayscale(1);background:#e4e5e7}
+.ld .r{font-size:15px;color:var(--mute);font-weight:600}
+.ld h3{margin:4px 0 0;font-size:clamp(32px,3.6vw,48px);letter-spacing:-.02em}
+.ld .co{margin:14px 0 26px;font-weight:700;color:var(--blue);font-size:17px}
+.ld ul{columns:2;column-gap:32px;margin:0;padding:0;list-style:none}
+.ld li{break-inside:avoid;padding:9px 0;border-top:1px solid var(--lineD);font-size:15.5px}
+@media(max-width:760px){.ld{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:18px}.ld ul{columns:1}.ld h3{font-size:26px}.ld .co{font-size:14.5px;margin:8px 0 14px}}
+.tl{margin-top:70px;border-top:2px solid var(--ink)}
+.yr{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,60px);padding:clamp(34px,5vw,60px) 0;border-bottom:1px solid var(--lineD)}
+.yr h3{margin:0;font:800 clamp(52px,7vw,104px)/.9 var(--en);font-stretch:112%;letter-spacing:-.04em;color:#d4d7dc;transition:color .6s}
+.yr.in h3{color:var(--ink)}
+.yr ul{margin:0;padding:0;list-style:none}
+.yr li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--lineD);font-size:16.5px}
+.yr li:first-child{border-top:0;padding-top:4px}
+.yr li span{font:700 14px var(--en);color:var(--blue);padding-top:3px}
+.yr li em{font-style:normal;color:var(--mute);font-size:14.5px;display:block}
+@media(max-width:700px){.yr{grid-template-columns:1fr}.yr li{grid-template-columns:54px minmax(0,1fr)}}
+.loc{margin-top:60px;border-top:2px solid var(--ink);border-bottom:1px solid var(--lineD)}
+.loc .info{padding:clamp(26px,4vw,50px)}
+.loc dl{margin:0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:24px}@media(max-width:760px){.loc dl{grid-template-columns:1fr}}
+.loc dl div{border-left:2px solid var(--blue);padding-left:18px}.loc dt{font:700 12.5px var(--en);letter-spacing:.08em;color:var(--blue)}
+.loc dd{margin:8px 0 0;font-size:18px;font-weight:700;line-height:1.5}
+.loc .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.loc .btn{color:var(--ink);font-size:15px;min-height:48px}
+.map{position:relative;background:radial-gradient(100% 100% at 50% 45%,#16203a,#0a0c10);min-height:420px;overflow:hidden}.mapc{position:absolute;inset:0}.mapc canvas{display:block}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,calc(-100% - 22px));text-align:center;z-index:2}
+.pin b{display:block;background:#fff;color:var(--ink);padding:10px 16px;font-size:14px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.pin i{display:block;width:16px;height:16px;background:var(--blue);border:3px solid #fff;border-radius:50%;margin:8px auto 0;box-shadow:0 0 0 0 rgba(45,91,255,.5);animation:pl 2s infinite}
+@keyframes pl{to{box-shadow:0 0 0 22px rgba(45,91,255,0)}}
+.map small{position:absolute;left:16px;right:16px;bottom:12px;font-size:12px;color:#8a93a3;z-index:2}
+@media(max-width:860px){.loc{grid-template-columns:1fr}.map{min-height:300px}}
+
+/* v8 회사소개: 페이퍼 에디토리얼 */
+main{background:var(--paper)}.p-co .white{background:var(--paper)}
+.letter{border-left:3px solid var(--blue);padding-left:clamp(18px,2.4vw,32px)}
+.letter p{font-size:clamp(17px,1.35vw,19px);line-height:2}
+.letter p:first-of-type{font-size:clamp(19px,1.6vw,23px);line-height:1.75;color:var(--ink)}
+.gr .ph{padding:0 24px 0 0}.gr .ph::before{content:"";position:absolute;left:24px;top:24px;right:0;height:calc(100% - 70px);background:var(--blue)}.gr .ph img{position:relative}.gr .ph figcaption{position:relative;margin-top:40px;font-size:15px;font-weight:600;color:var(--ink)}
+.ld{background:#fff;padding:clamp(20px,3vw,40px);margin-top:18px;border:0!important}
+.ld:first-of-type{margin-top:60px}
+.tl{border-top-color:var(--ink)}
+.loc{background:#fff;padding:clamp(24px,3vw,40px);border:0}
+@media(max-width:860px){.gr .ph{position:relative;top:0}}
+</style>
+</head>
+<body class="p-co hd-light" data-title="위뉴 WENEW">
+<header id="hd">
+  <div class="bar">
+    <a href="index.html" aria-label="위뉴 홈"><img class="logo lw" src="images/logo-white.png" alt="WENEW"><img class="logo li" src="images/logo-ink.png" alt=""></a>
+    <ul class="gnb" aria-label="주요 메뉴"><li class="cur"><a href="company.html">회사소개</a><div class="sub"><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></li><li><a href="business.html">사업영역</a><div class="sub"><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></li><li><a href="portfolio.html">수행실적</a><div class="sub"><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></li><li><a href="contact.html">업무의뢰</a><div class="sub"><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></li></ul>
+    <div class="hr"><a class="cta-s" href="contact.html">업무의뢰</a><button class="burger" id="burger" aria-label="전체 메뉴" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+  <div class="mega-bg"></div>
+</header>
+<div id="menu" aria-hidden="true"><div class="pic"></div><nav aria-label="전체 메뉴"><div class="g"><a href="company.html">Company<small>회사소개</small></a><div><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></div><div class="g"><a href="business.html">Business<small>사업영역</small></a><div><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></div><div class="g"><a href="portfolio.html">Portfolio<small>수행실적</small></a><div><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></div><div class="g"><a href="contact.html">Contact<small>업무의뢰</small></a><div><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></div><p class="tel">TEL 031-8027-3892 · 경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p></nav></div>
+<section class="svis v-co"><div class="co-word" aria-hidden="true"><span>WE ARE</span><span>NEW VETERAN</span></div><div class="wrap"><div class="bc"><a href="index.html">HOME</a><i>/</i><a href="company.html">회사소개</a><i>/</i><b id="bcCur">CEO 인사말</b></div><h1>Company</h1><p>대형건설사 마케팅 임원 출신이 직접 현장을 책임지는 분양 전문가 그룹입니다.</p></div><figure class="co-fig" aria-hidden="true"><span class="blk"></span><img src="images/exec-yoo.jpg" alt=""><img src="images/ceo-yoon.jpg" alt=""><img src="images/exec-yoonkm.jpg" alt=""></figure></section>
+<nav class="tabs" aria-label="회사소개 하위 메뉴"><div class="in"><a class="home" href="index.html" aria-label="홈으로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a class="t" href="#greeting">CEO 인사말</a><a class="t" href="#story">위뉴 스토리</a><a class="t" href="#leaders">경영진</a><a class="t" href="#history">연혁</a><a class="t" href="#location">오시는 길</a></div></nav>
+
+<main>
+<section class="panel sec white" id="p-greeting">
+  <div class="wrap gr">
+    <figure class="ph rv"><img src="images/ceo-yoon.jpg" alt="윤점식 대표이사"><figcaption>㈜위뉴 대표이사 윤점식</figcaption></figure>
+    <div>
+      <div class="kicker">CEO Message</div>
+      <h2 class="h3 rv">고객의 가치를 최우선으로,<br><em>책임 경영과 신뢰</em>로 약속을 지키겠습니다</h2>
+      <div class="letter rv" style="margin-top:44px">
+        <p>㈜위뉴는 대형건설사 및 마케팅 전문회사에서 다년간 분양 및 개발업무를 수행해 온 전문가들이 설립한 회사입니다.</p>
+        <p>변화하는 시장환경 속에서 개발사업의 성공을 위해서는 창의적인 기획력과 다양한 경험을 갖춘 마케팅 전문가가 필요합니다.</p>
+        <p>건설사와 시행사의 니즈뿐만 아니라 발주자와 수급자의 입장을 두루 경험한 위뉴의 경영진은 무엇보다 고객의 가치를 최우선하고 책임 경영과 신뢰를 바탕으로 약속을 지키겠습니다.</p>
+      </div>
+      <div class="sign"><span>㈜위뉴 대표이사</span><b>윤 점 식</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-story" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Wenew Story</div><h2 class="h3 rv">WE와 NEW, <em>위뉴의 세 가지 약속</em></h2><p class="lead rv">대형건설사 출신 전문가들이 모여 시작한 위뉴는 세 가지 약속으로 일합니다.</p></div>
+    <div class="vals">
+      <div class="val rv"><h3>We Create<br><i>New Value</i></h3><div><div class="no">01 · VALUE</div><h4>창의적인 사고와 뜨거운 열정으로<br>더 나은 내일의 길을 만들어 갑니다</h4><p>한치 앞을 내다보기 힘든 변화하는 시장환경 속에서, 열린 생각과 무한한 도전정신으로 새로운 길을 만들어 갑니다.</p></div></div>
+      <div class="val rv"><h3>We Are<br><i>New Veteran</i></h3><div><div class="no">02 · VETERAN</div><h4>차별화된 전문성과 풍부한 노하우를 가진<br>업계 최고의 전문가 그룹</h4><p>대형건설사 및 마케팅 전문회사 출신의 전문가들로 구성된 위뉴는 시장분석부터 마케팅, 사업 관리까지 풍부한 현장경험과 전문지식으로 고객의 성공에 함께합니다.</p></div></div>
+      <div class="val rv"><h3>We Prepare<br><i>New Success</i></h3><div><div class="no">03 · SUCCESS</div><h4>날카로운 통찰력과 철저한 시장분석으로<br>고객이 신뢰할 수 있는 내일을 준비합니다</h4><p>급변하는 시대적 상황 속에서도 예측 가능한 흐름을 보는 눈과 실행력으로, 고객의 성공은 물론 마음까지 아우르는 사람 중심의 신뢰 경영을 이어갑니다.</p></div></div>
+    </div>
+    <div class="why rv">
+      <h3>위뉴가 일하는 방식</h3>
+      <div class="grid4">
+        <div><b>시행사 관점의 판단</b><p>대행사가 아닌 사업 주체의 시각에서 사업수지를 지킵니다.</p></div>
+        <div><b>임원급 현장 총괄</b><p>임원이 직접 현장을 맡아 의사결정과 대응이 빠릅니다.</p></div>
+        <div><b>분양 전 과정 원스톱</b><p>시장조사부터 청약·계약까지 한 팀이 이어가 책임의 공백이 없습니다.</p></div>
+        <div><b>데이터 기반 관리</b><p>자체 통합관리 시스템으로 당첨자·부적격·계약을 관리합니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-leaders" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Leadership</div><h2 class="h3 rv">㈜대우건설 마케팅을 이끌던 임원진이<br><em>위뉴의 현장을 직접 책임집니다</em></h2></div>
+    <div id="lds"></div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-history" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">History</div><h2 class="h3 rv">2020년 설립 이후,<br><em>현장으로 증명해 온 시간</em></h2><p class="lead rv">주요 수행 현장과 회사의 걸음을 연도별로 정리했습니다.</p></div>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<section class="panel sec white" id="p-location" hidden>
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Location</div><h2 class="h3 rv">오시는 길</h2><p class="lead rv">방문 상담은 사전에 연락 주시면 임원이 직접 맞이하겠습니다.</p></div>
+    <div class="loc rv">
+      <div class="info">
+        <dl><div><dt>ADDRESS</dt><dd>경기도 하남시 미사대로 550<br>현대지식산업센터 한강미사 1차 A10-0059호</dd></div><div><dt>TEL</dt><dd><a href="tel:031-8027-3892">031-8027-3892</a></dd></div><div><dt>COMPANY</dt><dd>주식회사 위뉴 WENEW</dd></div></dl>
+        <div class="btns"><a class="btn" href="https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0%20%ED%95%9C%EA%B0%95%EB%AF%B8%EC%82%AC1%EC%B0%A8">네이버 지도 ↗</a><a class="btn" href="https://map.kakao.com/?q=%ED%98%84%EB%8C%80%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0%20%ED%95%9C%EA%B0%95%EB%AF%B8%EC%82%AC1%EC%B0%A8">카카오맵 ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<nav class="pnav" aria-label="페이지 이동"><a class="pv" href="index.html"><small>← HOME</small><b>Main</b><span>메인으로</span></a><a class="nx" href="business.html"><small>NEXT →</small><b>Business</b><span>사업영역</span></a></nav><footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">WENEW</p>
+    <div class="row">
+      <div><div class="fl"><a href="company.html">회사소개</a><a href="business.html">사업영역</a><a href="portfolio.html">수행실적</a><a href="contact.html">업무의뢰</a></div>
+      <p>상호 주식회사 위뉴 · 대표이사 윤점식 · 사업자등록번호 436-88-01996</p><p>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호 · TEL 031-8027-3892</p><p>© 2026 WENEW. All rights reserved.</p></div>
+      <a class="top-btn" href="#">TOP ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+const {$,esc}=W,{people}=WD;
+$('#lds').innerHTML=people.map(p=>`<article class="ld rv"><img src="images/${p.img}" alt="${p.n} ${p.r}" loading="lazy"><div><div class="r">${p.r}</div><h3>${p.n}</h3><p class="co">${p.co}</p><ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+const hist=[
+ [2025,[['','서수원 에피트 센트럴마크 분양대행','경기 수원 당수지구 · 470세대'],['','양주역 중흥 S-클래스 분양대행','공공지원민간임대 · 526세대']]],
+ [2024,[['','평택 푸르지오 센터파인 분양대행','경기 평택 화양지구 · 851세대']]],
+ [2022,[['','용계역 푸르지오 아츠베르 분양대행','대구 동구 · 1,313세대'],['','수지 몽펠리에 힐포레 분양대행','아파트 42세대 · 오피스텔 32실']]],
+ [2021,[['01','주택건설사업자 등록',''],['','구미 푸르지오 엘리포레시티 분양대행','2개 단지 · 1,722세대'],['','포천 금호어울림 센트럴 분양대행','579세대'],['','구미 송정 범양레우스 센트럴포레 분양대행','486세대'],['','에스아이팰리스 길동센텀 분양대행','도시형생활주택 · 오피스텔']]],
+ [2020,[['10','주식회사 위뉴 설립','']]]
+];
+$('#tl').innerHTML=hist.map(([y,l])=>`<div class="yr rv"><h3>${y}</h3><ul>${l.map(([m,t,e])=>`<li><span>${m?m+'월':''}</span><div>${t}${e?`<em>${e}</em>`:''}</div></li>`).join('')}</ul></div>`).join('');
+W.reveal();
+
+
+}
+</script>
+</body>
+</html>

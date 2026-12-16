@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업무의뢰 | 위뉴 WENEW</title>
+<meta name="claude:search" content="분양대행사 위뉴의 업무의뢰 페이지. 시행사가 분양대행을 의뢰하는 문의 양식과 연락처를 제공합니다.">
+<meta name="description" content="사업지 검토부터 분양대행 제안까지, 임원이 직접 상담합니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,500;112,700;112,800&family=Noto+Serif+KR:wght@500;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+main{background:#fff;color:var(--ink)}
+.ct{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(30px,6vw,90px);margin-top:60px}
+.ci{border-top:2px solid var(--ink)}
+.ci div{padding:22px 0;border-bottom:1px solid var(--lineD)}
+.ci small{display:block;font:700 12.5px var(--en);letter-spacing:.08em;color:var(--blue)}
+.ci b{display:block;font-size:19px;margin-top:6px;line-height:1.5}
+.ci .tel{font:800 clamp(30px,3.4vw,42px)/1.1 var(--en);font-stretch:112%}
+.ci p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.ci ul{margin:8px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+form{border:1px solid var(--lineD);padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+label{display:grid;gap:4px;font-size:14px;font-weight:700}
+label .req{color:var(--blue)}
+label.full{grid-column:1/-1}
+input,select,textarea{font:16px/1.4 var(--kr);padding:12px 0;border:0;border-bottom:1px solid #c8ccd3;background:transparent;color:var(--ink);min-height:48px;width:100%;border-radius:0}
+input:focus,select:focus,textarea:focus{border-bottom-color:var(--blue);outline:0}
+textarea{min-height:120px;resize:vertical}
+.chk{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--lineD);padding:0 16px;min-height:44px;font-weight:600;cursor:pointer}
+.chk label:has(input:checked){background:var(--ink);color:#fff;border-color:var(--ink)}
+.chk input{width:16px;min-height:16px;height:16px;accent-color:var(--blue)}
+.lg{grid-column:1/-1;font-size:14px;font-weight:700;margin-bottom:-10px}
+.agree{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13.5px;color:var(--mute);background:var(--paper);padding:16px}
+.agree input{width:20px;min-height:20px;height:20px;margin-top:1px;accent-color:var(--blue)}
+.send{grid-column:1/-1;min-height:60px;border:0;background:var(--blue);color:#fff;font:700 17px var(--kr);cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:0 26px;transition:.25s}
+.send:hover{background:#1f47e0}
+.msg{grid-column:1/-1;margin:0;font-size:15px;font-weight:700;min-height:1.5em}
+@media(max-width:900px){.ct{grid-template-columns:1fr}}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+
+/* v8 업무의뢰: 다크 정보 패널 + 화이트 폼 */
+.ct{gap:0;align-items:stretch;box-shadow:0 30px 80px rgba(10,12,16,.12)}
+.ci{background:var(--ink);color:#fff;padding:clamp(26px,4vw,48px);border-top:0}
+.ci div{border-bottom-color:rgba(255,255,255,.14)}.ci div:last-child{border-bottom:0}
+.ci small{color:var(--blue2)}.ci p,.ci ul{color:#9aa1ab}.ci .tel{color:#fff}
+.ci a[href*=company]{color:#fff}
+form{border:0;background:#fff}
+.hpf{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#form .send[disabled]{opacity:.55;cursor:wait}
+</style>
+</head>
+<body class="p-ct" data-title="위뉴 WENEW">
+<header id="hd">
+  <div class="bar">
+    <a href="index.html" aria-label="위뉴 홈"><img class="logo lw" src="images/logo-white.png" alt="WENEW"><img class="logo li" src="images/logo-ink.png" alt=""></a>
+    <ul class="gnb" aria-label="주요 메뉴"><li><a href="company.html">회사소개</a><div class="sub"><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></li><li><a href="business.html">사업영역</a><div class="sub"><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></li><li><a href="portfolio.html">수행실적</a><div class="sub"><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></li><li class="cur"><a href="contact.html">업무의뢰</a><div class="sub"><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></li></ul>
+    <div class="hr"><a class="cta-s" href="contact.html">업무의뢰</a><button class="burger" id="burger" aria-label="전체 메뉴" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+  <div class="mega-bg"></div>
+</header>
+<div id="menu" aria-hidden="true"><div class="pic"></div><nav aria-label="전체 메뉴"><div class="g"><a href="company.html">Company<small>회사소개</small></a><div><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></div><div class="g"><a href="business.html">Business<small>사업영역</small></a><div><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></div><div class="g"><a href="portfolio.html">Portfolio<small>수행실적</small></a><div><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></div><div class="g"><a href="contact.html">Contact<small>업무의뢰</small></a><div><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></div><p class="tel">TEL 031-8027-3892 · 경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p></nav></div>
+<section class="svis v-ct"><div class="ct-grid" aria-hidden="true"></div><div class="wrap"><div class="ct-l"><div class="bc"><a href="index.html">HOME</a><i>/</i><a href="contact.html">업무의뢰</a><i>/</i><b id="bcCur">분양대행 의뢰</b></div><h1>Contact</h1><p>사업지 검토부터 분양대행 제안까지, 임원이 직접 상담합니다.</p></div><a class="ct-tel" href="tel:031-8027-3892"><small>CALL</small>031-8027-3892</a></div></section>
+<nav class="tabs" aria-label="업무의뢰 하위 메뉴"><div class="in"><a class="home" href="index.html" aria-label="홈으로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a class="t" href="#inquiry">분양대행 의뢰</a><a class="t" href="company.html#location">오시는 길</a></div></nav>
+
+<main>
+<section class="panel sec white" id="p-inquiry">
+  <div class="wrap">
+    <div class="stit"><div class="kicker">Contact</div><h2 class="h3 rv">분양대행 의뢰</h2><p class="lead rv">사업지 정보를 남겨 주시면 임원진이 직접 검토한 뒤 연락드리겠습니다.</p></div>
+    <div class="ct">
+      <div class="ci rv">
+        <div><small>CALL</small><a class="tel" href="tel:031-8027-3892">031-8027-3892</a></div>
+        <div><small>OFFICE</small><b>경기도 하남시 미사대로 550<br>현대지식산업센터 한강미사 1차 A10-0059호</b><p><a href="company.html#location" style="border-bottom:1px solid">오시는 길 보기 →</a></p></div>
+        <div><small>BEFORE YOU ASK</small><p>아래 내용을 함께 알려주시면 더 빠르게 검토할 수 있습니다.</p><ul><li>사업지 위치와 블록·지번</li><li>공급 규모(세대수·주택형)</li><li>분양 예정 시기와 진행 단계</li></ul></div>
+      </div>
+      <form id="form" novalidate class="rv">
+        <p class="lg">의뢰 분야</p>
+        <div class="chk" role="group" aria-label="의뢰 분야"><label><input type="checkbox" name="kind" value="분양대행" checked>분양대행</label><label><input type="checkbox" name="kind" value="시장조사·분양성 검토">시장조사·분양성 검토</label><label><input type="checkbox" name="kind" value="입주관리·입주촉진">입주관리·입주촉진</label><label><input type="checkbox" name="kind" value="미분양 판매">미분양 판매</label></div>
+        <label><span>회사명 (시행사) <b class="req">*</b></span><input name="company" id="f-company" autocomplete="organization"></label>
+        <label><span>담당자명 · 직함 <b class="req">*</b></span><input name="name" id="f-name" autocomplete="name"></label>
+        <label><span>연락처 <b class="req">*</b></span><input name="phone" id="f-phone" type="tel" autocomplete="tel"></label>
+        <label>이메일<input name="email" id="f-email" type="email" autocomplete="email"></label>
+        <label>사업지 위치<input name="site" id="f-site" placeholder="예) 경기도 ○○시 ○○지구 A1BL"></label>
+        <label>공급 규모<input name="size" id="f-size" placeholder="예) 아파트 850세대"></label>
+        <label>분양 예정 시기<select name="when" id="f-when"><option>6개월 이내</option><option>6개월 ~ 1년</option><option>1년 이후</option><option>분양 진행 중</option><option>입주 예정 · 진행 중</option></select></label>
+        <label>현재 진행 단계<select name="stage" id="f-stage"><option>사업 검토</option><option>인허가 진행</option><option>사업승인 완료</option><option>분양 중</option><option>준공 · 입주</option></select></label>
+        <div class="hpf" aria-hidden="true"><input name="hp" tabindex="-1" autocomplete="off"></div>
+        <label class="full">문의 내용<textarea name="msg" id="f-msg" placeholder="사업 개요와 궁금하신 점을 자유롭게 적어 주세요."></textarea></label>
+        <label class="agree"><input type="checkbox" id="f-agree"> [필수] 문의 처리를 위한 개인정보(회사명·성명·연락처·이메일) 수집·이용에 동의합니다. 수집된 정보는 상담 목적으로만 사용되며 상담 완료 후 파기합니다.</label>
+        <button class="send" type="submit"><span>의뢰 접수하기</span><span aria-hidden="true">→</span></button>
+        <p class="msg" id="msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<nav class="pnav" aria-label="페이지 이동"><a class="pv" href="portfolio.html"><small>← PREV</small><b>Portfolio</b><span>수행실적</span></a><a class="nx" href="company.html"><small>NEXT →</small><b>Company</b><span>회사소개</span></a></nav><footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">WENEW</p>
+    <div class="row">
+      <div><div class="fl"><a href="company.html">회사소개</a><a href="business.html">사업영역</a><a href="portfolio.html">수행실적</a><a href="contact.html">업무의뢰</a></div>
+      <p>상호 주식회사 위뉴 · 대표이사 윤점식 · 사업자등록번호 436-88-01996</p><p>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호 · TEL 031-8027-3892</p><p>© 2026 WENEW. All rights reserved.</p></div>
+      <a class="top-btn" href="#">TOP ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script>
+{
+// ===== 상담신청 접수: 구글 시트(Apps Script 웹 앱)로 보냅니다 =====
+// 아래 주소는 Apps Script '웹 앱' 배포 주소(https://script.google.com/macros/s/.../exec)입니다.
+const INQUIRY_URL='https://script.google.com/macros/s/AKfycbyCNFgZN0f3CRHzytbYLcyXZVYCTFLGqLlDS9NsNvXVSDGySueEA0R71aOly5fZeAwt/exec';
+const TEL='031-8027-3892';
+const {$}=W,form=$('#form'),msg=$('#msg'),btn=form.querySelector('.send'),t0=Date.now();
+const say=(t,err)=>{msg.textContent=t;msg.style.color=err?'#c62828':''};
+form.addEventListener('submit',async e=>{e.preventDefault();
+ const fd=new FormData(form),f=Object.fromEntries(fd);
+ if(!(f.company||'').trim()||!(f.name||'').trim()||!(f.phone||'').trim())return say('회사명, 담당자명, 연락처를 입력해 주세요.',1);
+ if((f.phone||'').replace(/\D/g,'').length<8)return say('연락처를 정확히 입력해 주세요.',1);
+ if(f.email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email))return say('이메일 주소를 정확히 입력해 주세요.',1);
+ if(!$('#f-agree').checked)return say('개인정보 수집·이용에 동의해 주세요.',1);
+ const body=new URLSearchParams();
+ ['company','name','phone','email','site','size','when','stage','msg','hp'].forEach(k=>body.append(k,f[k]||''));
+ body.append('kind',fd.getAll('kind').join(','));body.append('agree','1');body.append('t',String(Date.now()-t0));
+ btn.disabled=true;say('접수 중입니다…');
+ try{
+  if(!INQUIRY_URL)throw new Error('no url');
+  const r=await fetch(INQUIRY_URL,{method:'POST',body,redirect:'follow'});
+  let d=null;try{d=await r.json()}catch(_){}
+  if(r.ok&&d&&d.ok){form.reset();say('의뢰가 접수되었습니다. 담당 임원이 확인 후 빠르게 연락드리겠습니다.')}
+  else say((d&&d.message)||`접수 중 문제가 발생했습니다. 대표전화 ${TEL}로 연락 주세요.`,1);
+ }catch(_){say(`지금은 온라인 접수가 어렵습니다. 대표전화 ${TEL}로 연락 주시면 바로 상담해 드립니다.`,1)}
+ finally{btn.disabled=false}
+});
+
+}
+</script>
+</body>
+</html>
