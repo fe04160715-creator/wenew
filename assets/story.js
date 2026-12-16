@@ -137,9 +137,13 @@ function mount(o){
  function setScene(s){if(s!==scene){scene=s;tc=performance.now();o.onScene&&o.onScene(s)}}
  function readScroll(){const r=section.getBoundingClientRect(),tot=r.height-innerHeight,pr=cl(-r.top/Math.max(1,tot)),f=Math.min(pr*5,4.9999);
   setScene(Math.floor(f));q=f-Math.floor(f);if(scene===0)q=cl(q);o.onProgress&&o.onProgress(scene,q,pr)}
+ /* 자동 재생: 장면별 시간(초) — 마지막 장면은 완료 후 잠시 머문 뒤 처음으로 */
+ const AD=o.auto||null,AS=AD?AD.reduce((a,d,i)=>(a.push((a[i]||0)+d),a),[0]):null,ATOT=AD?AS[AD.length]:0;let t0=performance.now(),pz=0;
+ function readClock(now){const el=((now-t0)/1000)%ATOT;let s=0;while(s<AD.length-1&&el>=AS[s+1])s++;
+  const d=AD[s],x=(el-AS[s])/d;setScene(s);q=s===AD.length-1?cl(x/.72):cl(x/.9);o.onProgress&&o.onProgress(scene,q,el/ATOT)}
  function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;const t=now/1000;
-  if(fixS===null)readScroll();
-  const T=targets(t),kb=RM?1:1-Math.pow(1-.085,dt*60),kc=RM?1:1-Math.pow(1-.12,dt*60),since=(now-tc)/1000;
+  if(fixS===null)AD?readClock(now):readScroll();
+  const T=targets(t),kb=RM?1:1-Math.pow(1-.11,dt*60),kc=RM?1:1-Math.pow(1-.15,dt*60),since=(now-tc)/1000;
   c.clearRect(0,0,W,H);
   for(const p of P){const tg=T[p.i];if(!tg)continue;const k=since>p.r5*.45?kb:kb*.12;
    p.x+=(tg[0]-p.x)*k;p.y+=(tg[1]-p.y)*k;p.w+=(tg[2]-p.w)*k;p.h+=(tg[3]-p.h)*k;
@@ -153,9 +157,10 @@ function mount(o){
  host.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();ptr=[e.clientX-b.left,e.clientY-b.top]});host.addEventListener('pointerleave',()=>ptr=null);
  if(fixS!==null){setScene(+fixS);q=+(fixQ||.5);o.onProgress&&o.onProgress(scene,q,0);tc=-1e9;
   const T=targets(3);for(const p of P){const tg=T[p.i];p.x=tg[0];p.y=tg[1];p.w=tg[2];p.h=tg[3];[p.cr,p.cg,p.cb]=tg[4];p.ca=tg[5]}}
- new IntersectionObserver(e=>{run=e[0].isIntersecting;if(run){last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}}).observe(section);
+ new IntersectionObserver(e=>{const was=run;run=e[0].isIntersecting;const n=performance.now();if(!run&&was)pz=n;if(run){if(!was&&pz)t0+=n-pz;last=n;cancelAnimationFrame(raf);raf=requestAnimationFrame(loop)}}).observe(section);
+ document.addEventListener('visibilitychange',()=>{const n=performance.now();if(document.hidden)pz=n;else if(pz){t0+=n-pz;pz=0}});
  raf=requestAnimationFrame(loop);
- return {goto(s){const r=section.getBoundingClientRect(),top=scrollY+r.top,tot=r.height-innerHeight;scrollTo({top:top+tot*((s+.02)/5),behavior:RM?'auto':'smooth'})}};
+ return {goto(s){if(AD){t0=performance.now()-AS[s]*1000;return}const r=section.getBoundingClientRect(),top=scrollY+r.top,tot=r.height-innerHeight;scrollTo({top:top+tot*((s+.02)/5),behavior:RM?'auto':'smooth'})}};
 }
 window.WenewStory={mount};
 })();
