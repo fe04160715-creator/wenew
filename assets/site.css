@@ -227,3 +227,17 @@ body.menu-open .fcta{opacity:0;pointer-events:none}
 .fc-tel:hover .n,.fc-tel:focus-visible .n{opacity:1}
 @media(min-width:761px){.p-main .snav .wrap{padding-right:clamp(0px,20vw,290px)}}
 @media(max-width:760px){.fc-tel .n{display:none}.fc-tel .l{display:inline}}
+
+/* 회사소개 배너: 브랜드 카드 (인물 사진 없이) */
+.co-card{position:absolute;right:clamp(18px,5vw,100px);bottom:0;width:clamp(300px,31vw,470px);height:calc(100% - clamp(110px,15vh,150px));margin:0;z-index:1;animation:sup 1.2s .35s both}
+.co-card .sh{position:absolute;left:-22px;top:-22px;width:46%;height:58%;background:var(--ink)}
+.co-card .cc{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,2.4vw,34px);background:var(--blue);color:#fff;overflow:hidden}
+.co-card .cc::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(160deg,#000 10%,transparent 75%);mask-image:linear-gradient(160deg,#000 10%,transparent 75%)}
+.cc-top{position:relative;display:flex;justify-content:space-between;font:700 12px var(--en);letter-spacing:.18em;color:rgba(255,255,255,.78)}
+.cc-word{position:relative;display:grid;font:800 clamp(64px,7.6vw,118px)/.86 var(--en);letter-spacing:-.05em}
+.cc-word .o{color:transparent;-webkit-text-stroke:1.5px #fff}
+.co-card ul{position:relative;list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.3)}
+.co-card li{display:flex;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:15px;font-weight:600}
+.co-card li i{font:800 12px var(--en);font-style:normal;color:rgba(255,255,255,.65);letter-spacing:.06em}
+@media(max-width:1100px){.co-card ul{display:none}}
+@media(max-width:760px){.co-card{top:88px;bottom:auto;height:auto;width:150px;right:18px}.co-card .sh{left:-10px;top:-10px}.co-card .cc{padding:16px}.cc-top{display:none}.cc-word{font-size:50px}}
