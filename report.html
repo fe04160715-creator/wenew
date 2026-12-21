@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리포트 | 위뉴 WENEW</title>
+<meta name="claude:search" content="분양대행사 위뉴의 리포트 페이지. 매월 발간하는 분양시장 월간 리포트의 최신호 요약(이달의 한 줄, 핵심 지표, 이달의 이슈, 목차)과 지난 호 목록을 보여주고, 페이지 이미지로 넘겨 보는 뷰어와 PDF 내려받기를 제공합니다.">
+<meta name="description" content="위뉴가 매월 정리하는 분양시장 리포트입니다. 숫자 너머의 흐름까지 읽어 드립니다.">
+<link rel="preload" href="assets/fonts/Paperlogy-7Bold.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="assets/fonts/Paperlogy-4Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=be178693">
+<style>
+/* ===== 리포트: 배너 ===== */
+.v-rp{background:linear-gradient(120deg,#0b1430 0%,#101d42 55%,#0b1430 100%);color:#fff;position:relative;overflow:hidden}
+.v-rp .rp-glow{position:absolute;right:-10%;top:-30%;width:70%;height:160%;background:radial-gradient(closest-side,rgba(240,182,90,.18),transparent 70%);pointer-events:none}
+.v-rp .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px}
+.v-rp .bc a,.v-rp .bc i{color:#9aa6c4}.v-rp .bc b{color:#f0b65a}
+.v-rp p{color:#c3cbe0}
+.rp-stack{position:relative;display:block;width:clamp(220px,25vw,380px);margin-bottom:-40px;transform:rotate(-3deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.rp-stack:hover{transform:rotate(-1deg) translateY(-6px)}
+.rp-stack img{position:relative;display:block;width:100%;border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.5);aspect-ratio:1.414/1;object-fit:cover}
+.rp-stack span{position:absolute;inset:0;border-radius:6px;background:#1b2a55;border:1px solid rgba(255,255,255,.12)}
+.rp-stack .s1{transform:translate(14px,-12px) rotate(4deg);opacity:.75}.rp-stack .s2{transform:translate(26px,-22px) rotate(8deg);opacity:.45}
+@media(max-width:860px){.v-rp .wrap{grid-template-columns:1fr}.rp-stack{width:min(76vw,320px);margin:10px 0 -30px auto}}
+
+/* ===== 리포트: 본문 ===== */
+.p-rp main,.p-rp .panel{background:#f4f2ee}
+.rp{padding:clamp(80px,9vw,130px) 0 clamp(80px,9vw,120px);color:#0e1a33}
+.rp .kick{font:700 12.5px var(--en);letter-spacing:.2em;color:#b07a1e;text-transform:uppercase}
+.rp h2{margin:14px 0 0;font-size:clamp(28px,3.2vw,44px);line-height:1.25;letter-spacing:-.035em}
+/* 최신호 */
+.latest{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:44px;align-items:start}
+.cv{position:relative;display:block;border-radius:10px;overflow:hidden;box-shadow:0 24px 50px rgba(14,26,51,.22);cursor:zoom-in;background:#0b1430}
+.cv img{display:block;width:100%;aspect-ratio:1.414/1;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.cv:hover img{transform:scale(1.025)}
+.cv .open{position:absolute;right:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:rgba(11,20,48,.82);color:#fff;font-size:14px;font-weight:700;backdrop-filter:blur(6px)}
+.lt-meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:#5b6478}
+.lt-meta .no{font:800 13px var(--en);letter-spacing:.08em;color:#fff;background:#0e1a33;padding:5px 10px;border-radius:4px}
+.lt-meta .new{font:800 11px var(--en);letter-spacing:.12em;color:#0e1a33;background:#f0b65a;padding:5px 8px;border-radius:4px}
+.lt h3{margin:16px 0 6px;font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em;line-height:1.3}
+.lt .per{color:#5b6478;font-weight:600}
+.oneline{margin:22px 0 0;padding:18px 20px;border-left:3px solid #f0b65a;background:#fff;border-radius:0 8px 8px 0}
+.oneline small{display:block;font-size:12.5px;font-weight:700;color:#b07a1e;letter-spacing:.04em}
+.oneline b{display:block;margin-top:6px;font-size:clamp(17px,1.5vw,20px);line-height:1.45;letter-spacing:-.02em}
+.kpi{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:18px;background:#dcd8cf;border:1px solid #dcd8cf;border-radius:8px;overflow:hidden}
+.kpi div{background:#fff;padding:16px 18px}
+.kpi small{display:block;font-size:12.5px;color:#5b6478;font-weight:600}
+.kpi b{display:block;margin-top:6px;font:800 clamp(24px,2.2vw,30px)/1.1 var(--en);letter-spacing:-.02em}
+.kpi b em{font-style:normal;font-size:.5em;font-weight:700;margin-left:3px;color:#5b6478}
+.kpi i{display:block;margin-top:6px;font-style:normal;font-size:12.5px;font-weight:700}
+.kpi i s{display:inline-block;width:0;height:0;border-left:4.5px solid transparent;border-right:4.5px solid transparent;margin:0 5px 1px 0;vertical-align:middle}
+.kpi i.dn s{border-top:7px solid currentColor}.kpi i.up s{border-bottom:7px solid currentColor}
+.kpi i.dn{color:#2f55d4}.kpi i.up{color:#c46a12}.kpi i.nt{color:#5b6478}
+.lt .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.rbtn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px;border-radius:999px;font-weight:700;font-size:15px;border:1.5px solid #0e1a33;transition:background .25s,color .25s,transform .25s}
+.rbtn.fill{background:#0e1a33;color:#fff}.rbtn.fill:hover{background:#1a2b57;transform:translateY(-2px)}
+.rbtn.line{color:#0e1a33}.rbtn.line:hover{background:#0e1a33;color:#fff}
+.rbtn svg{width:18px;height:18px}
+/* 이슈 · 목차 */
+.sub2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(40px,5vw,64px)}
+.box{background:#fff;border-radius:12px;padding:clamp(22px,2.6vw,32px)}
+.box h4{margin:0 0 14px;font-size:17px;letter-spacing:-.02em;display:flex;justify-content:space-between;align-items:baseline}
+.box h4 small{font:700 11.5px var(--en);letter-spacing:.16em;color:#8a90a0}
+.iss{list-style:none;margin:0;padding:0}
+.iss li{display:grid;grid-template-columns:auto auto 1fr;gap:12px;align-items:center;padding:13px 0;border-top:1px solid #ece9e2;font-weight:600;font-size:15.5px}
+.iss li:first-child{border-top:0}
+.iss .tg{font-size:12px;font-weight:800;color:#0e1a33;background:#eef0f6;padding:4px 9px;border-radius:4px}
+.iss time{font:700 13px var(--en);color:#8a90a0}
+.toc{list-style:none;margin:0;padding:0}
+.toc .pt{font-size:12.5px;font-weight:800;color:#b07a1e;padding:12px 0 6px;letter-spacing:.02em}
+.toc .pt:first-child{padding-top:0}
+.toc button{width:100%;display:grid;grid-template-columns:30px 1fr auto;gap:8px;align-items:center;text-align:left;background:none;border:0;border-top:1px solid #ece9e2;padding:12px 0;font:inherit;font-weight:600;font-size:15.5px;color:#0e1a33;cursor:pointer}
+.toc button b{font:800 13px var(--en);color:#b07a1e}
+.toc button span:last-child{font:700 13px var(--en);color:#8a90a0;transition:color .2s}
+.toc button:hover span:nth-child(2){text-decoration:underline;text-underline-offset:4px}
+.toc button:hover span:last-child{color:#0e1a33}
+/* 지난 리포트 */
+.arc{margin-top:clamp(70px,8vw,110px)}
+.arc-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.yrs{display:flex;gap:6px;flex-wrap:wrap}
+.yrs button{height:38px;padding:0 16px;border-radius:999px;border:1px solid #cfcabf;background:transparent;font:700 14px var(--en);color:#5b6478;cursor:pointer}
+.yrs button.on{background:#0e1a33;border-color:#0e1a33;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:28px}
+.card{display:block;background:#fff;border-radius:10px;overflow:hidden;text-align:left;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(14,26,51,.14)}
+.card img{display:block;width:100%;aspect-ratio:1.414/1;object-fit:cover;background:#0b1430}
+.card div{padding:18px 20px 20px}
+.card small{font:800 12px var(--en);letter-spacing:.08em;color:#b07a1e}
+.card b{display:block;margin-top:6px;font-size:17px;letter-spacing:-.02em}
+.card p{margin:6px 0 0;color:#5b6478;font-size:14.5px;line-height:1.55}
+.empty{margin-top:28px;padding:36px;border:1px dashed #cfcabf;border-radius:10px;color:#8a90a0;text-align:center}
+.rp-ask{margin-top:clamp(60px,7vw,90px);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:clamp(26px,3vw,38px);border-radius:12px;background:#0e1a33;color:#fff}
+.rp-ask b{font-size:clamp(18px,1.7vw,22px);letter-spacing:-.02em}
+.rp-ask p{margin:6px 0 0;color:#aab3c8}
+.rp-ask .rbtn{border-color:#f0b65a;background:#f0b65a;color:#0e1a33}
+.rp-ask .rbtn:hover{background:#fff;border-color:#fff}
+@media(max-width:900px){.latest,.sub2{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.kpi b{font-size:22px}.iss li{grid-template-columns:auto 1fr}.iss time{display:none}}
+
+/* ===== 뷰어 ===== */
+.rv-dlg{position:fixed;inset:0;z-index:200;background:#0a0f1f;display:none;flex-direction:column}
+.rv-dlg.on{display:flex}
+.rv-bar{flex:none;display:flex;align-items:center;gap:14px;height:64px;padding:0 clamp(14px,2vw,28px);background:#0e1730;color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.rv-bar .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+.rv-bar .pg{font:700 14px var(--en);color:#aab3c8;white-space:nowrap}
+.rv-bar a,.rv-bar button{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.rv-bar a:hover,.rv-bar button:hover{background:rgba(255,255,255,.1)}
+.rv-bar .x{width:40px;padding:0;justify-content:center;font-size:20px}
+.rv-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:clamp(14px,2.4vw,36px) clamp(10px,2vw,24px) 60px}
+.rv-body img{display:block;width:100%;max-width:1200px;margin:0 auto clamp(10px,1.4vw,20px);border-radius:4px;background:#141c33;aspect-ratio:1.414/1;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+body.rv-open{overflow:hidden}
+body.rv-open .fcta{display:none}
+@media(max-width:560px){.rv-bar .dl span{display:none}.rv-bar{gap:8px}}
+</style>
+
+</head>
+<body class="p-rp" data-title="위뉴 WENEW">
+<header id="hd">
+  <div class="bar">
+    <a href="index.html" aria-label="위뉴 홈"><img class="logo lw" src="images/logo-white.png" alt="WENEW"><img class="logo li" src="images/logo-ink.png" alt=""></a>
+    <ul class="gnb" aria-label="주요 메뉴"><li><a href="company.html">회사소개</a><div class="sub"><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></li><li><a href="business.html">사업영역</a><div class="sub"><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></li><li><a href="portfolio.html">수행실적</a><div class="sub"><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></li><li class="cur"><a href="report.html">리포트</a><div class="sub"><a href="report.html#monthly">월간 분양시장 리포트</a></div></li><li><a href="contact.html">업무의뢰</a><div class="sub"><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></li></ul>
+    <div class="hr"><a class="cta-s" href="contact.html">업무의뢰</a><button class="burger" id="burger" aria-label="전체 메뉴" aria-expanded="false"><span></span><span></span></button></div>
+  </div>
+  <div class="mega-bg"></div>
+</header>
+<div id="menu" aria-hidden="true"><div class="pic"></div><nav aria-label="전체 메뉴"><div class="g"><a href="company.html">Company<small>회사소개</small></a><div><a href="company.html#greeting">CEO 인사말</a><a href="company.html#story">위뉴 스토리</a><a href="company.html#leaders">경영진</a><a href="company.html#history">연혁</a><a href="company.html#location">오시는 길</a></div></div><div class="g"><a href="business.html">Business<small>사업영역</small></a><div><a href="business.html#sales">분양대행</a><a href="business.html#movein">입주관리 · 입주촉진</a><a href="business.html#system">통합관리 시스템</a></div></div><div class="g"><a href="portfolio.html">Portfolio<small>수행실적</small></a><div><a href="portfolio.html#sales">분양대행 실적</a><a href="portfolio.html#movein">입주촉진 실적</a><a href="portfolio.html#career">임원진 경력</a></div></div><div class="g"><a href="report.html">Report<small>리포트</small></a><div><a href="report.html#monthly">월간 분양시장 리포트</a></div></div><div class="g"><a href="contact.html">Contact<small>업무의뢰</small></a><div><a href="contact.html#inquiry">분양대행 의뢰</a><a href="company.html#location">오시는 길</a></div></div><p class="tel">TEL 031-8027-3892 · 경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호</p></nav></div>
+<section class="svis v-rp"><div class="rp-glow" aria-hidden="true"></div><div class="wrap"><div class="rp-l"><div class="bc"><a href="index.html">HOME</a><i>/</i><a href="report.html">리포트</a><i>/</i><b id="bcCur">월간 분양시장 리포트</b></div><h1>Report</h1><p>위뉴가 매월 정리하는 분양시장 리포트입니다. 숫자 너머의 흐름까지 읽어 드립니다.</p></div><a class="rp-stack" href="report.html#monthly" data-latest aria-label="최신 리포트 보기"><span class="s2"></span><span class="s1"></span><img src="reports/latest-cover.jpg" alt="최신 분양시장 월간 리포트 표지"></a></div></section>
+<nav class="tabs" aria-label="리포트 하위 메뉴"><div class="in"><a class="home" href="index.html" aria-label="홈으로"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a><a class="t" href="#monthly">월간 분양시장 리포트</a></div></nav>
+
+<main>
+<section class="panel rp" id="p-monthly" aria-labelledby="rpTitle">
+  <div class="wrap">
+    <div class="kick rv">Monthly Report</div>
+    <h2 class="rv" id="rpTitle">분양시장 월간 리포트</h2>
+    <div id="latest"></div>
+    <div class="arc">
+      <div class="arc-top"><div><div class="kick">Archive</div><h2>지난 리포트</h2></div><div class="yrs" id="yrs"></div></div>
+      <div class="grid" id="grid"></div>
+    </div>
+    <div class="rp-ask rv"><div><b>리포트에 담지 못한 우리 사업지 이야기가 궁금하신가요?</b><p>사업지별 시장 분석과 분양성 검토는 위뉴 임원진이 직접 답변드립니다.</p></div><a class="rbtn" href="contact.html#inquiry">분양성 검토 의뢰하기 →</a></div>
+  </div>
+</section>
+</main>
+<div class="rv-dlg" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle">
+  <div class="rv-bar"><div class="t" id="vTitle"></div><div class="pg" id="vPg"></div><a class="dl" id="vDl" href="#" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg><span>PDF 내려받기</span></a><button class="x" id="vX" type="button" aria-label="닫기">×</button></div>
+  <div class="rv-body" id="vBody"></div>
+</div>
+
+<nav class="pnav" aria-label="페이지 이동"><a class="pv" href="portfolio.html"><small>← PREV</small><b>Portfolio</b><span>수행실적</span></a><a class="nx" href="contact.html"><small>NEXT →</small><b>Contact</b><span>업무의뢰</span></a></nav><div class="fcta" role="complementary" aria-label="빠른 상담">
+  <a class="fc-tel" href="tel:031-8027-3892" aria-label="전화 상담 031-8027-3892"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span class="n">031-8027-3892</span><span class="l">전화 상담</span></a>
+  <a class="fc-go" href="contact.html#inquiry"><span>분양대행 의뢰하기</span><i aria-hidden="true">→</i></a>
+</div>
+<footer>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">WENEW</p>
+    <div class="row">
+      <div><div class="fl"><a href="company.html">회사소개</a><a href="business.html">사업영역</a><a href="portfolio.html">수행실적</a><a href="report.html">리포트</a><a href="contact.html">업무의뢰</a></div>
+      <p>상호 주식회사 위뉴 · 대표이사 윤점식 · 사업자등록번호 436-88-01996</p><p>경기도 하남시 미사대로 550, 현대지식산업센터 한강미사 1차 A10-0059호 · TEL 031-8027-3892</p><p>© 2026 WENEW. All rights reserved.</p></div>
+      <a class="top-btn" href="#">TOP ↑</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/data.js?v=8cc04a3b"></script>
+<script src="assets/site.js?v=ff89bebb"></script>
+<script>
+{
+const {$,$$,esc}=W;
+const box=$('#latest'),grid=$('#grid'),yrs=$('#yrs'),dlg=$('#viewer'),vb=$('#vBody'),vt=$('#vTitle'),vp=$('#vPg'),vd=$('#vDl');
+const fmtNo=no=>no.replace('-','.');
+const cls=n=>/^▼|^-|하락|감소/.test(n)?'dn':/^▲|^\+|상승|증가/.test(n)?'up':'nt';
+const pimg=(r,i)=>`${r.dir}/p${String(i).padStart(2,'0')}.jpg`;
+let L=[],cur=null,io=null;
+function renderLatest(r){
+ const k=(r.kpis||[]).map(x=>`<div><small>${esc(x.label)}</small><b>${esc(x.value)}<em>${esc(x.unit||'')}</em></b>${x.note?`<i class="${cls(x.note)}">${/^[▲▼]/.test(x.note)?'<s aria-hidden="true"></s>':''}${esc(x.note.replace(/^[▲▼]\s*/,''))}</i>`:''}</div>`).join('');
+ const iss=(r.issues||[]).map(([t,d,s])=>`<li><span class="tg">${esc(t)}</span><time>${esc(d)}</time><span>${esc(s)}</span></li>`).join('');
+ let n=0;const toc=(r.toc||[]).map(([pt,items])=>`<li class="pt">${esc(pt)}</li>`+items.map(([t,p])=>`<li><button type="button" data-p="${p}"><b>${String(++n).padStart(2,'0')}</b><span>${esc(t)}</span><span>p.${String(p).padStart(2,'0')}</span></button></li>`).join('')).join('');
+ box.innerHTML=`<div class="latest">
+  <a class="cv rv" href="?no=${r.no}" data-open="${r.no}"><img src="${r.dir}/cover.jpg" alt="${esc(r.title)} 표지"><span class="open">리포트 보기 · ${r.pages}쪽</span></a>
+  <div class="lt rv"><div class="lt-meta"><span class="no">${fmtNo(r.no)}</span><span class="new">LATEST</span><span>${esc(r.date.replace(/-/g,'.'))} 발간</span></div>
+   <h3>${esc(r.title)}</h3><div class="per">${esc(r.period)}</div>
+   ${r.headline?`<div class="oneline"><small>이달의 한 줄</small><b>${esc(r.headline)}</b></div>`:''}
+   ${k?`<div class="kpi">${k}</div>`:''}
+   <div class="btns"><a class="rbtn fill" href="?no=${r.no}" data-open="${r.no}">리포트 보기 →</a><a class="rbtn line" href="${r.pdf}" download="${esc(r.download||'')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>PDF 내려받기</a></div>
+  </div></div>
+  ${iss||toc?`<div class="sub2">${iss?`<div class="box rv"><h4>이달의 이슈<small>ISSUE</small></h4><ul class="iss">${iss}</ul></div>`:''}${toc?`<div class="box rv"><h4>목차<small>CONTENTS</small></h4><ul class="toc">${toc}</ul></div>`:''}</div>`:''}`;
+ $$('[data-open]',box).forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(r.no)}));
+ $$('.toc button',box).forEach(b=>b.addEventListener('click',()=>open(r.no,+b.dataset.p)));
+}
+function renderArc(y){
+ const past=L.slice(1),ys=[...new Set(past.map(r=>r.no.slice(0,4)))];
+ yrs.innerHTML=ys.length>1?['전체',...ys].map(v=>`<button type="button" class="${(y||'전체')===v?'on':''}" data-y="${v}">${v}</button>`).join(''):'';
+ $$('button',yrs).forEach(b=>b.addEventListener('click',()=>renderArc(b.dataset.y==='전체'?null:b.dataset.y)));
+ const list=past.filter(r=>!y||r.no.startsWith(y));
+ grid.outerHTML=list.length?`<div class="grid" id="grid">${list.map(r=>`<button type="button" class="card" data-no="${r.no}"><img src="${r.dir}/cover.jpg" alt="" loading="lazy"><div><small>${fmtNo(r.no)}</small><b>${esc(r.title)}</b><p>${esc(r.headline||r.period)}</p></div></button>`).join('')}</div>`
+  :`<div class="grid" id="grid" style="display:block"><div class="empty">지난 호가 이곳에 차곡차곡 쌓입니다. 매월 새 리포트가 발간되면 최신호는 위에, 지난 호는 여기에 정리됩니다.</div></div>`;
+ $$('#grid .card').forEach(c=>c.addEventListener('click',()=>open(c.dataset.no)));
+}
+function open(no,page){
+ const r=L.find(x=>x.no===no);if(!r)return;cur=r;
+ vt.textContent=`${r.title} · ${r.period}`;vd.href=r.pdf;vd.setAttribute('download',r.download||'');
+ vb.innerHTML=Array.from({length:r.pages},(_,i)=>`<img src="${pimg(r,i+1)}" alt="${esc(r.title)} ${i+1}쪽" loading="${i<2?'eager':'lazy'}" data-i="${i+1}">`).join('');
+ dlg.classList.add('on');document.body.classList.add('rv-open');vb.scrollTop=0;
+ history.replaceState(null,'',`?no=${no}${location.hash||'#monthly'}`);
+ io&&io.disconnect();io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)vp.textContent=`${String(e.target.dataset.i).padStart(2,'0')} / ${r.pages}`})},{root:vb,threshold:.5});
+ $$('img',vb).forEach(i=>io.observe(i));vp.textContent=`01 / ${r.pages}`;
+ if(page>1)requestAnimationFrame(()=>{const t=vb.querySelector(`img[data-i="${page}"]`);t&&t.scrollIntoView({block:'start'})});
+ $('#vX').focus();
+}
+function close(){dlg.classList.remove('on');document.body.classList.remove('rv-open');io&&io.disconnect();vb.innerHTML='';history.replaceState(null,'',location.pathname+(location.hash||''))}
+$('#vX').addEventListener('click',close);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.classList.contains('on'))close()});
+fetch('reports/index.json',{cache:'no-cache'}).then(r=>r.json()).then(list=>{
+ L=list.sort((a,b)=>b.no.localeCompare(a.no));
+ if(!L.length){box.innerHTML='<div class="empty">첫 리포트를 준비하고 있습니다.</div>';return}
+ renderLatest(L[0]);renderArc(null);W.reveal&&W.reveal();
+ const q=new URLSearchParams(location.search).get('no');if(q)open(q);
+}).catch(()=>{box.innerHTML='<div class="empty">리포트 목록을 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</div>'});
+$$('[data-latest]').forEach(a=>a.addEventListener('click',e=>{if(L[0]){e.preventDefault();open(L[0].no)}}));
+
+}
+</script>
+</body>
+</html>
