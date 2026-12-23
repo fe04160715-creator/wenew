@@ -228,3 +228,11 @@ body.menu-open .fcta{opacity:0;pointer-events:none}
 @media(min-width:761px){.p-main .snav .wrap{padding-right:clamp(0px,20vw,290px)}}
 @media(max-width:760px){.fc-tel .n{display:none}.fc-tel .l{display:inline}}
 
+
+/* 푸터: 회사소개서 */
+footer .fl{align-items:center}
+footer .fl-pdf{display:inline-flex;border:1px solid #3a404b;border-radius:999px;overflow:hidden}
+footer .fl-pdf a{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;font-size:13.5px;color:#e6e9ee;transition:background .2s,color .2s}
+footer .fl-pdf a+a{border-left:1px solid #3a404b}
+footer .fl-pdf a:hover{background:var(--blue);color:#fff}
+footer .fl-pdf i{font-style:normal;font-size:12px;opacity:.8}
