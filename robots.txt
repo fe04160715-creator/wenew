@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /reports/inbox/
+
+Sitemap: https://wenew.kr/sitemap.xml
